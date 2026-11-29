@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:35:12Z",
+  "updated_at": "2026-11-29T18:23:43Z",
   "items": [
     {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -7,7 +7,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-29T17:01:02Z",
       "category": "ETF & tổ chức",
-      "priority": 14.95
+      "priority": 14.89
     },
     {
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T14:00:00Z",
       "category": "Bảo mật",
-      "priority": 12.7
+      "priority": 12.63
     },
     {
       "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
@@ -23,7 +23,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-28T07:43:00Z",
       "category": "Pháp lý",
-      "priority": 12.18
+      "priority": 12.11
     },
     {
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
@@ -31,7 +31,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T12:43:57Z",
       "category": "Sàn & giao dịch",
-      "priority": 11.6
+      "priority": 11.53
     },
     {
       "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
@@ -39,7 +39,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-27T21:15:29Z",
       "category": "ETF & tổ chức",
-      "priority": 11.31
+      "priority": 11.24
     },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -47,7 +47,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T19:06:11Z",
       "category": "Bitcoin",
-      "priority": 11.13
+      "priority": 11.06
     },
     {
       "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
@@ -111,7 +111,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T13:02:18Z",
       "category": "Bitcoin",
-      "priority": 10.62
+      "priority": 10.55
     },
     {
       "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -119,7 +119,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-28T13:28:00Z",
       "category": "Altcoin & DeFi",
-      "priority": 9.66
+      "priority": 9.59
     },
     {
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
@@ -127,7 +127,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T09:32:51Z",
       "category": "Altcoin & DeFi",
-      "priority": 9.33
+      "priority": 9.26
     },
     {
       "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
@@ -135,7 +135,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-27T20:46:02Z",
       "category": "Bitcoin",
-      "priority": 9.27
+      "priority": 9.2
     },
     {
       "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
@@ -143,7 +143,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-27T19:46:02Z",
       "category": "Bitcoin",
-      "priority": 9.18
+      "priority": 9.11
     }
   ]
 }
