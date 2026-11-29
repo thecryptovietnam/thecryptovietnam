@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:28:29Z",
+  "updated_at": "2026-11-29T21:27:14Z",
   "items": [
     {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -7,7 +7,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-29T17:01:02Z",
       "category": "ETF & tổ chức",
-      "priority": 14.71
+      "priority": 14.63
     },
     {
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T14:00:00Z",
       "category": "Bảo mật",
-      "priority": 12.46
+      "priority": 12.38
     },
     {
       "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
@@ -23,7 +23,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-28T07:43:00Z",
       "category": "Pháp lý",
-      "priority": 11.94
+      "priority": 11.86
     },
     {
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
@@ -31,23 +31,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T12:43:57Z",
       "category": "Sàn & giao dịch",
-      "priority": 11.35
-    },
-    {
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T21:15:29Z",
-      "category": "ETF & tổ chức",
-      "priority": 11.07
-    },
-    {
-      "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-      "url": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-26T21:13:53Z",
-      "category": "Pháp lý",
-      "priority": 11
+      "priority": 11.27
     },
     {
       "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
@@ -98,12 +82,20 @@
       "priority": 11
     },
     {
+      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
+      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-27T21:15:29Z",
+      "category": "ETF & tổ chức",
+      "priority": 11
+    },
+    {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
       "source": "CoinDesk",
       "published_at": "2026-11-28T19:06:11Z",
       "category": "Bitcoin",
-      "priority": 10.89
+      "priority": 10.8
     },
     {
       "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
@@ -111,7 +103,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T13:02:18Z",
       "category": "Bitcoin",
-      "priority": 10.38
+      "priority": 10.3
     },
     {
       "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -119,7 +111,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-28T13:28:00Z",
       "category": "Altcoin & DeFi",
-      "priority": 9.42
+      "priority": 9.33
     },
     {
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
@@ -127,15 +119,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T09:32:51Z",
       "category": "Altcoin & DeFi",
-      "priority": 9.09
-    },
-    {
-      "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-      "url": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-      "source": "Decrypt",
-      "published_at": "2026-11-27T20:46:02Z",
-      "category": "Bitcoin",
-      "priority": 9.02
+      "priority": 9.01
     },
     {
       "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
@@ -143,6 +127,22 @@
       "source": "CoinDesk",
       "published_at": "2026-11-27T04:29:47Z",
       "category": "Ethereum",
+      "priority": 9
+    },
+    {
+      "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
+      "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-27T04:47:36Z",
+      "category": "Ethereum",
+      "priority": 9
+    },
+    {
+      "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
+      "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
+      "source": "CoinDesk",
+      "published_at": "2026-11-27T09:49:55Z",
+      "category": "Bitcoin",
       "priority": 9
     }
   ]
