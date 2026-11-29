@@ -1,11 +1,11 @@
 {
-  "generated_at": 1795971106985,
+  "generated_at": 1795973708553,
   "sample": [
     {
       "symbol": "BTCUSDT",
       "interval": "1h",
-      "from": 1794891600000,
-      "to": 1795967999999,
+      "from": 1794895200000,
+      "to": 1795971599999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -21,7 +21,7 @@
           "time": 1795413599999,
           "side": "LONG",
           "entry": 61663.53024,
-          "exit": 63430.33810954,
+          "exit": 63430.35767343,
           "return_pct": 2.765,
           "exit_reason": "TP"
         },
@@ -37,7 +37,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 61312.46004,
-          "exit": 60631.51978739,
+          "exit": 60631.51977745,
           "return_pct": -1.211,
           "exit_reason": "SL"
         },
@@ -45,7 +45,7 @@
           "time": 1795946399999,
           "side": "SHORT",
           "entry": 58601.87728,
-          "exit": 59102.4999235,
+          "exit": 59102.49992367,
           "return_pct": -0.954,
           "exit_reason": "SL"
         }
@@ -55,8 +55,8 @@
     {
       "symbol": "ETHUSDT",
       "interval": "1h",
-      "from": 1794891600000,
-      "to": 1795967999999,
+      "from": 1794895200000,
+      "to": 1795971599999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -64,16 +64,16 @@
       },
       "trades": 3,
       "win_rate": 33.3,
-      "average_return_pct": -0.602,
+      "average_return_pct": -0.603,
       "total_compounded_pct": -1.83,
-      "max_drawdown_pct": -1.84,
+      "max_drawdown_pct": -1.85,
       "sample": [
         {
           "time": 1795319999999,
           "side": "SHORT",
           "entry": 1660.387856,
-          "exit": 1689.36975491,
-          "return_pct": -1.845,
+          "exit": 1689.37107893,
+          "return_pct": -1.846,
           "exit_reason": "SL"
         },
         {
@@ -88,7 +88,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 1721.774286,
-          "exit": 1699.37456732,
+          "exit": 1699.37456712,
           "return_pct": -1.401,
           "exit_reason": "SL"
         }
@@ -98,8 +98,8 @@
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
-      "from": 1794891600000,
-      "to": 1795967999999,
+      "from": 1794895200000,
+      "to": 1795971599999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -125,8 +125,8 @@
     {
       "symbol": "SPCXUSDT",
       "interval": "1h",
-      "from": 1794891600000,
-      "to": 1795967999999,
+      "from": 1794895200000,
+      "to": 1795971599999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -142,7 +142,7 @@
           "time": 1795402799999,
           "side": "SHORT",
           "entry": 130.583878,
-          "exit": 131.31342835,
+          "exit": 131.31342487,
           "return_pct": -0.659,
           "exit_reason": "SL"
         },
@@ -150,7 +150,7 @@
           "time": 1795438799999,
           "side": "SHORT",
           "entry": 131.183758,
-          "exit": 132.22706786,
+          "exit": 132.2270662,
           "return_pct": -0.895,
           "exit_reason": "SL"
         }
@@ -160,8 +160,8 @@
     {
       "symbol": "SOLUSDT",
       "interval": "1h",
-      "from": 1794891600000,
-      "to": 1795967999999,
+      "from": 1794895200000,
+      "to": 1795971599999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -177,7 +177,7 @@
           "time": 1795406399999,
           "side": "LONG",
           "entry": 71.36427,
-          "exit": 73.34292932,
+          "exit": 73.34292851,
           "return_pct": 2.673,
           "exit_reason": "TP"
         },
@@ -185,7 +185,7 @@
           "time": 1795593599999,
           "side": "SHORT",
           "entry": 67.756446,
-          "exit": 69.00332764,
+          "exit": 69.00332763,
           "return_pct": -1.94,
           "exit_reason": "SL"
         },
