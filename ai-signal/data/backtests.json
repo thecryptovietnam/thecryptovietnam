@@ -1,5 +1,5 @@
 {
-  "generated_at": 1795980833502,
+  "generated_at": 1795984106502,
   "sample": [
     {
       "symbol": "BTCUSDT",
@@ -7,13 +7,52 @@
     },
     {
       "symbol": "ETHUSDT",
-      "error": "OKX market API HTTP 429; keep last valid data"
+      "interval": "1h",
+      "from": 1794906000000,
+      "to": 1795982399999,
+      "assumptions": {
+        "fee_bps_each_side": 5,
+        "slippage_bps_each_side": 2,
+        "funding_included": false
+      },
+      "trades": 3,
+      "win_rate": 33.3,
+      "average_return_pct": -0.602,
+      "total_compounded_pct": -1.83,
+      "max_drawdown_pct": -1.84,
+      "sample": [
+        {
+          "time": 1795319999999,
+          "side": "SHORT",
+          "entry": 1660.387856,
+          "exit": 1689.36979897,
+          "return_pct": -1.845,
+          "exit_reason": "SL"
+        },
+        {
+          "time": 1795571999999,
+          "side": "SHORT",
+          "entry": 1657.138506,
+          "exit": 1631.636262,
+          "return_pct": 1.439,
+          "exit_reason": "TIME"
+        },
+        {
+          "time": 1795748399999,
+          "side": "LONG",
+          "entry": 1721.774286,
+          "exit": 1699.37456731,
+          "return_pct": -1.401,
+          "exit_reason": "SL"
+        }
+      ],
+      "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
     },
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
-      "from": 1794902400000,
-      "to": 1795978799999,
+      "from": 1794906000000,
+      "to": 1795982399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -29,7 +68,7 @@
           "time": 1795942799999,
           "side": "SHORT",
           "entry": 703.449282,
-          "exit": 720.91823043,
+          "exit": 720.91823045,
           "return_pct": -2.583,
           "exit_reason": "SL"
         }
@@ -39,33 +78,25 @@
     {
       "symbol": "SPCXUSDT",
       "interval": "1h",
-      "from": 1794902400000,
-      "to": 1795978799999,
+      "from": 1794906000000,
+      "to": 1795982399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
         "funding_included": false
       },
-      "trades": 2,
+      "trades": 1,
       "win_rate": 0.0,
-      "average_return_pct": -0.777,
-      "total_compounded_pct": -1.55,
-      "max_drawdown_pct": -1.55,
+      "average_return_pct": -0.659,
+      "total_compounded_pct": -0.66,
+      "max_drawdown_pct": -0.66,
       "sample": [
         {
           "time": 1795402799999,
           "side": "SHORT",
           "entry": 130.583878,
-          "exit": 131.31342213,
+          "exit": 131.31348402,
           "return_pct": -0.659,
-          "exit_reason": "SL"
-        },
-        {
-          "time": 1795438799999,
-          "side": "SHORT",
-          "entry": 131.183758,
-          "exit": 132.2270649,
-          "return_pct": -0.895,
           "exit_reason": "SL"
         }
       ],
@@ -74,8 +105,8 @@
     {
       "symbol": "SOLUSDT",
       "interval": "1h",
-      "from": 1794902400000,
-      "to": 1795978799999,
+      "from": 1794906000000,
+      "to": 1795982399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -91,7 +122,7 @@
           "time": 1795406399999,
           "side": "LONG",
           "entry": 71.36427,
-          "exit": 73.34293606,
+          "exit": 73.34294816,
           "return_pct": 2.673,
           "exit_reason": "TP"
         },
@@ -99,7 +130,7 @@
           "time": 1795593599999,
           "side": "SHORT",
           "entry": 67.756446,
-          "exit": 69.00332771,
+          "exit": 69.00332784,
           "return_pct": -1.94,
           "exit_reason": "SL"
         },
@@ -107,7 +138,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 72.344466,
-          "exit": 71.3630528,
+          "exit": 71.36305279,
           "return_pct": -1.457,
           "exit_reason": "SL"
         },
