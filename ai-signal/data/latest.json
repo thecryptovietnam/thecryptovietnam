@@ -1,109 +1,109 @@
 {
   "status": "live",
   "source": "OKX V5 public SWAP market data — USDT settled (volume ranking is estimated)",
-  "generated_at": 1795987629281,
+  "generated_at": 1795991180277,
   "scan_minutes": 15,
   "ranking_method": "OKX live USDT-settled SWAP; ranked by estimated 24h USDT volume = base volume * latest price",
   "symbols": [
     {
       "symbol": "BTCUSDT",
-      "quote_volume_24h": 5096543514.87228,
-      "change_pct_24h": 0.8288220200449059
+      "quote_volume_24h": 5347979483.68169,
+      "change_pct_24h": 0.26184454560782555
     },
     {
       "symbol": "ETHUSDT",
-      "quote_volume_24h": 4189397754.3251395,
-      "change_pct_24h": 0.3722423954892973
+      "quote_volume_24h": 4342753005.3949995,
+      "change_pct_24h": -0.24572714555075592
     },
     {
       "symbol": "ZECUSDT",
-      "quote_volume_24h": 1030108711.6676,
-      "change_pct_24h": 3.075137395292904
+      "quote_volume_24h": 1034824812.9054,
+      "change_pct_24h": 1.3295015415521583
     },
     {
       "symbol": "SPCXUSDT",
-      "quote_volume_24h": 588196164.3665,
-      "change_pct_24h": 0.8463689261694052
+      "quote_volume_24h": 586939323.375,
+      "change_pct_24h": 0.3098080701224193
     },
     {
       "symbol": "SOLUSDT",
-      "quote_volume_24h": 533449090.8975,
-      "change_pct_24h": 1.2382578992314208
+      "quote_volume_24h": 544271712.8196,
+      "change_pct_24h": 0.028401022436796985
     },
     {
       "symbol": "SOXLUSDT",
-      "quote_volume_24h": 372774007.0015,
-      "change_pct_24h": 6.232686980609414
+      "quote_volume_24h": 390329610.6633,
+      "change_pct_24h": 4.48629188590417
     },
     {
       "symbol": "SNDKUSDT",
-      "quote_volume_24h": 271405030.23396,
-      "change_pct_24h": 3.8281432919690994
+      "quote_volume_24h": 283087222.20492,
+      "change_pct_24h": 2.7169457781941686
     },
     {
       "symbol": "WLFIUSDT",
-      "quote_volume_24h": 224042359.6663,
-      "change_pct_24h": -6.411764705882361
+      "quote_volume_24h": 223026326.41720003,
+      "change_pct_24h": -8.002302820955665
     },
     {
       "symbol": "HYPEUSDT",
-      "quote_volume_24h": 155490059.8922,
-      "change_pct_24h": 3.321263778518335
+      "quote_volume_24h": 161586018.90179998,
+      "change_pct_24h": 1.4391925238405934
     },
     {
       "symbol": "XRPUSDT",
-      "quote_volume_24h": 154141062.52380002,
-      "change_pct_24h": -0.10691756655618612
+      "quote_volume_24h": 158403182.2381,
+      "change_pct_24h": -1.0534156203447553
     },
     {
       "symbol": "DOGEUSDT",
-      "quote_volume_24h": 145973566.1541,
-      "change_pct_24h": 1.4716312056737735
+      "quote_volume_24h": 152722476.72,
+      "change_pct_24h": 0.282236726053986
     },
     {
       "symbol": "PEPEUSDT",
-      "quote_volume_24h": 137148526.0808,
-      "change_pct_24h": 2.393315428230358
+      "quote_volume_24h": 139096136.2852,
+      "change_pct_24h": 1.168147905953676
     },
     {
       "symbol": "NVDAUSDT",
-      "quote_volume_24h": 117832867.33049999,
-      "change_pct_24h": 1.5717754991904975
+      "quote_volume_24h": 128583228.05999999,
+      "change_pct_24h": 1.1611422399243843
     },
     {
       "symbol": "PIEVERSEUSDT",
-      "quote_volume_24h": 86515871.7375,
-      "change_pct_24h": -0.14067215714358428
+      "quote_volume_24h": 85697445.60000001,
+      "change_pct_24h": -0.7577128966355429
     },
     {
       "symbol": "TRUMPUSDT",
-      "quote_volume_24h": 85207960.63854,
-      "change_pct_24h": -6.1401172083111355
+      "quote_volume_24h": 83710846.04112001,
+      "change_pct_24h": -7.224133368616037
     },
     {
       "symbol": "SKHYNIXUSDT",
-      "quote_volume_24h": 66439678.1168,
-      "change_pct_24h": 4.651440870501022
+      "quote_volume_24h": 70644330.8776,
+      "change_pct_24h": 3.894862604540017
     },
     {
       "symbol": "XAUUSDT",
-      "quote_volume_24h": 62458200.7352,
-      "change_pct_24h": 0.37989559703737186
+      "quote_volume_24h": 65932366.46400001,
+      "change_pct_24h": 0.05735824319896832
     },
     {
       "symbol": "NEARUSDT",
-      "quote_volume_24h": 60674280.433,
-      "change_pct_24h": 0.6137061029662494
+      "quote_volume_24h": 61973282.664,
+      "change_pct_24h": -1.2542372881356068
     },
     {
-      "symbol": "OUSDT",
-      "quote_volume_24h": 54645123.019999996,
-      "change_pct_24h": -20.72051399724645
+      "symbol": "MUUSDT",
+      "quote_volume_24h": 56317303.7306,
+      "change_pct_24h": 2.2680348355247792
     },
     {
       "symbol": "MMTUSDT",
-      "quote_volume_24h": 53548615.708,
-      "change_pct_24h": 9.257781324820424
+      "quote_volume_24h": 54689764.964,
+      "change_pct_24h": 13.145161290322594
     }
   ],
   "signals": [
@@ -112,34 +112,34 @@
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 59942.9,
+      "price": 59285.8,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 45.5,
-      "volume_ratio": 2.25,
-      "close_time": 1795986899999,
+      "rsi": 34.0,
+      "volume_ratio": 1.16,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 5096543514.87228,
-      "change_pct_24h": 0.8288220200449059
+      "quote_volume_24h": 5347979483.68169,
+      "change_pct_24h": 0.26184454560782555
     },
     {
       "symbol": "BTCUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 60211.3,
+      "price": 59479.4,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 60.0,
-      "volume_ratio": 0.37,
-      "close_time": 1795985999999,
+      "rsi": 47.4,
+      "volume_ratio": 1.68,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 5096543514.87228,
-      "change_pct_24h": 0.8288220200449059
+      "quote_volume_24h": 5347979483.68169,
+      "change_pct_24h": 0.26184454560782555
     },
     {
       "symbol": "BTCUSDT",
@@ -155,42 +155,42 @@
       "volume_ratio": 1.06,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 5096543514.87228,
-      "change_pct_24h": 0.8288220200449059
+      "quote_volume_24h": 5347979483.68169,
+      "change_pct_24h": 0.26184454560782555
     },
     {
       "symbol": "ETHUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 1654.49,
+      "price": 1635.48,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 43.6,
-      "volume_ratio": 3.13,
-      "close_time": 1795986899999,
+      "rsi": 32.5,
+      "volume_ratio": 1.59,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 4189397754.3251395,
-      "change_pct_24h": 0.3722423954892973
+      "quote_volume_24h": 4342753005.3949995,
+      "change_pct_24h": -0.24572714555075592
     },
     {
       "symbol": "ETHUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 1664.96,
+      "price": 1642.0,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 57.7,
-      "volume_ratio": 0.25,
-      "close_time": 1795985999999,
+      "rsi": 45.2,
+      "volume_ratio": 1.61,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 4189397754.3251395,
-      "change_pct_24h": 0.3722423954892973
+      "quote_volume_24h": 4342753005.3949995,
+      "change_pct_24h": -0.24572714555075592
     },
     {
       "symbol": "ETHUSDT",
@@ -206,42 +206,42 @@
       "volume_ratio": 0.83,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 4189397754.3251395,
-      "change_pct_24h": 0.3722423954892973
+      "quote_volume_24h": 4342753005.3949995,
+      "change_pct_24h": -0.24572714555075592
     },
     {
       "symbol": "ZECUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 740.78,
+      "price": 723.55,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 46.8,
-      "volume_ratio": 1.16,
-      "close_time": 1795986899999,
+      "rsi": 33.2,
+      "volume_ratio": 0.98,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 1030108711.6676,
-      "change_pct_24h": 3.075137395292904
+      "quote_volume_24h": 1034824812.9054,
+      "change_pct_24h": 1.3295015415521583
     },
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 745.45,
+      "price": 730.4,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 59.8,
-      "volume_ratio": 0.45,
-      "close_time": 1795985999999,
+      "rsi": 49.8,
+      "volume_ratio": 0.86,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 1030108711.6676,
-      "change_pct_24h": 3.075137395292904
+      "quote_volume_24h": 1034824812.9054,
+      "change_pct_24h": 1.3295015415521583
     },
     {
       "symbol": "ZECUSDT",
@@ -257,42 +257,42 @@
       "volume_ratio": 0.93,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 1030108711.6676,
-      "change_pct_24h": 3.075137395292904
+      "quote_volume_24h": 1034824812.9054,
+      "change_pct_24h": 1.3295015415521583
     },
     {
       "symbol": "SPCXUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 133.5,
+      "price": 132.79,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 44.0,
-      "volume_ratio": 2.19,
-      "close_time": 1795986899999,
+      "rsi": 26.2,
+      "volume_ratio": 3.03,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 588196164.3665,
-      "change_pct_24h": 0.8463689261694052
+      "quote_volume_24h": 586939323.375,
+      "change_pct_24h": 0.3098080701224193
     },
     {
       "symbol": "SPCXUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 133.86,
+      "price": 133.1,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 63.1,
+      "rsi": 49.6,
       "volume_ratio": 0.05,
-      "close_time": 1795985999999,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 588196164.3665,
-      "change_pct_24h": 0.8463689261694052
+      "quote_volume_24h": 586939323.375,
+      "change_pct_24h": 0.3098080701224193
     },
     {
       "symbol": "SPCXUSDT",
@@ -308,42 +308,42 @@
       "volume_ratio": 0.07,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 588196164.3665,
-      "change_pct_24h": 0.8463689261694052
+      "quote_volume_24h": 586939323.375,
+      "change_pct_24h": 0.3098080701224193
     },
     {
       "symbol": "SOLUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 71.37,
+      "price": 70.37,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 39.1,
-      "volume_ratio": 3.66,
-      "close_time": 1795986899999,
+      "rsi": 29.1,
+      "volume_ratio": 1.26,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 533449090.8975,
-      "change_pct_24h": 1.2382578992314208
+      "quote_volume_24h": 544271712.8196,
+      "change_pct_24h": 0.028401022436796985
     },
     {
       "symbol": "SOLUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 71.92,
+      "price": 70.72,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 58.7,
-      "volume_ratio": 0.28,
-      "close_time": 1795985999999,
+      "rsi": 45.4,
+      "volume_ratio": 1.49,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 533449090.8975,
-      "change_pct_24h": 1.2382578992314208
+      "quote_volume_24h": 544271712.8196,
+      "change_pct_24h": 0.028401022436796985
     },
     {
       "symbol": "SOLUSDT",
@@ -359,42 +359,42 @@
       "volume_ratio": 0.76,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 533449090.8975,
-      "change_pct_24h": 1.2382578992314208
+      "quote_volume_24h": 544271712.8196,
+      "change_pct_24h": 0.028401022436796985
     },
     {
       "symbol": "SOXLUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 38.57,
+      "price": 37.67,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 49.3,
-      "volume_ratio": 2.09,
-      "close_time": 1795986899999,
+      "rsi": 34.4,
+      "volume_ratio": 3.31,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 372774007.0015,
-      "change_pct_24h": 6.232686980609414
+      "quote_volume_24h": 390329610.6633,
+      "change_pct_24h": 4.48629188590417
     },
     {
       "symbol": "SOXLUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 39.06,
+      "price": 38.13,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 75.2,
-      "volume_ratio": 0.97,
-      "close_time": 1795985999999,
+      "rsi": 58.3,
+      "volume_ratio": 1.31,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 372774007.0015,
-      "change_pct_24h": 6.232686980609414
+      "quote_volume_24h": 390329610.6633,
+      "change_pct_24h": 4.48629188590417
     },
     {
       "symbol": "SOXLUSDT",
@@ -410,42 +410,42 @@
       "volume_ratio": 0.47,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 372774007.0015,
-      "change_pct_24h": 6.232686980609414
+      "quote_volume_24h": 390329610.6633,
+      "change_pct_24h": 4.48629188590417
     },
     {
       "symbol": "SNDKUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 89.12,
+      "price": 87.85,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 44.7,
-      "volume_ratio": 3.22,
-      "close_time": 1795986899999,
+      "rsi": 33.6,
+      "volume_ratio": 1.68,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 271405030.23396,
-      "change_pct_24h": 3.8281432919690994
+      "quote_volume_24h": 283087222.20492,
+      "change_pct_24h": 2.7169457781941686
     },
     {
       "symbol": "SNDKUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 90.36,
+      "price": 88.28,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 71.2,
-      "volume_ratio": 0.64,
-      "close_time": 1795985999999,
+      "rsi": 54.0,
+      "volume_ratio": 1.62,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 271405030.23396,
-      "change_pct_24h": 3.8281432919690994
+      "quote_volume_24h": 283087222.20492,
+      "change_pct_24h": 2.7169457781941686
     },
     {
       "symbol": "SNDKUSDT",
@@ -461,42 +461,42 @@
       "volume_ratio": 0.65,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 271405030.23396,
-      "change_pct_24h": 3.8281432919690994
+      "quote_volume_24h": 283087222.20492,
+      "change_pct_24h": 2.7169457781941686
     },
     {
       "symbol": "WLFIUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.01605,
+      "price": 0.01606,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 50.2,
-      "volume_ratio": 2.02,
-      "close_time": 1795986899999,
+      "rsi": 50.3,
+      "volume_ratio": 0.55,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 224042359.6663,
-      "change_pct_24h": -6.411764705882361
+      "quote_volume_24h": 223026326.41720003,
+      "change_pct_24h": -8.002302820955665
     },
     {
       "symbol": "WLFIUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.01575,
+      "price": 0.01613,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 29.7,
-      "volume_ratio": 0.46,
-      "close_time": 1795985999999,
+      "rsi": 34.7,
+      "volume_ratio": 0.52,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 224042359.6663,
-      "change_pct_24h": -6.411764705882361
+      "quote_volume_24h": 223026326.41720003,
+      "change_pct_24h": -8.002302820955665
     },
     {
       "symbol": "WLFIUSDT",
@@ -512,42 +512,42 @@
       "volume_ratio": 0.49,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 224042359.6663,
-      "change_pct_24h": -6.411764705882361
+      "quote_volume_24h": 223026326.41720003,
+      "change_pct_24h": -8.002302820955665
     },
     {
       "symbol": "HYPEUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 64.903,
+      "price": 63.596,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 46.0,
-      "volume_ratio": 1.48,
-      "close_time": 1795986899999,
+      "rsi": 30.6,
+      "volume_ratio": 0.7,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 155490059.8922,
-      "change_pct_24h": 3.321263778518335
+      "quote_volume_24h": 161586018.90179998,
+      "change_pct_24h": 1.4391925238405934
     },
     {
       "symbol": "HYPEUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 65.345,
+      "price": 63.882,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 63.8,
-      "volume_ratio": 0.9,
-      "close_time": 1795985999999,
+      "rsi": 50.4,
+      "volume_ratio": 1.64,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 155490059.8922,
-      "change_pct_24h": 3.321263778518335
+      "quote_volume_24h": 161586018.90179998,
+      "change_pct_24h": 1.4391925238405934
     },
     {
       "symbol": "HYPEUSDT",
@@ -563,42 +563,42 @@
       "volume_ratio": 1.19,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 155490059.8922,
-      "change_pct_24h": 3.321263778518335
+      "quote_volume_24h": 161586018.90179998,
+      "change_pct_24h": 1.4391925238405934
     },
     {
       "symbol": "XRPUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.9392,
+      "price": 0.9272,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 41.5,
-      "volume_ratio": 3.49,
-      "close_time": 1795986899999,
+      "rsi": 29.0,
+      "volume_ratio": 1.45,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 154141062.52380002,
-      "change_pct_24h": -0.10691756655618612
+      "quote_volume_24h": 158403182.2381,
+      "change_pct_24h": -1.0534156203447553
     },
     {
       "symbol": "XRPUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.9444,
+      "price": 0.9322,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 56.0,
-      "volume_ratio": 0.38,
-      "close_time": 1795985999999,
+      "rsi": 44.0,
+      "volume_ratio": 1.6,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 154141062.52380002,
-      "change_pct_24h": -0.10691756655618612
+      "quote_volume_24h": 158403182.2381,
+      "change_pct_24h": -1.0534156203447553
     },
     {
       "symbol": "XRPUSDT",
@@ -614,42 +614,42 @@
       "volume_ratio": 0.7,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 154141062.52380002,
-      "change_pct_24h": -0.10691756655618612
+      "quote_volume_24h": 158403182.2381,
+      "change_pct_24h": -1.0534156203447553
     },
     {
       "symbol": "DOGEUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.05741,
+      "price": 0.05668,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 41.5,
-      "volume_ratio": 3.68,
-      "close_time": 1795986899999,
+      "rsi": 31.5,
+      "volume_ratio": 1.21,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 145973566.1541,
-      "change_pct_24h": 1.4716312056737735
+      "quote_volume_24h": 152722476.72,
+      "change_pct_24h": 0.282236726053986
     },
     {
       "symbol": "DOGEUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.05779,
+      "price": 0.0569,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 60.5,
-      "volume_ratio": 0.32,
-      "close_time": 1795985999999,
+      "rsi": 47.9,
+      "volume_ratio": 2.12,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 145973566.1541,
-      "change_pct_24h": 1.4716312056737735
+      "quote_volume_24h": 152722476.72,
+      "change_pct_24h": 0.282236726053986
     },
     {
       "symbol": "DOGEUSDT",
@@ -665,42 +665,42 @@
       "volume_ratio": 0.99,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 145973566.1541,
-      "change_pct_24h": 1.4716312056737735
+      "quote_volume_24h": 152722476.72,
+      "change_pct_24h": 0.282236726053986
     },
     {
       "symbol": "PEPEUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 3.4647e-06,
+      "price": 3.394e-06,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 42.9,
-      "volume_ratio": 3.45,
-      "close_time": 1795986899999,
+      "rsi": 31.9,
+      "volume_ratio": 1.32,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 137148526.0808,
-      "change_pct_24h": 2.393315428230358
+      "quote_volume_24h": 139096136.2852,
+      "change_pct_24h": 1.168147905953676
     },
     {
       "symbol": "PEPEUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 3.503e-06,
+      "price": 3.4175e-06,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 62.8,
-      "volume_ratio": 0.48,
-      "close_time": 1795985999999,
+      "rsi": 47.4,
+      "volume_ratio": 1.86,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 137148526.0808,
-      "change_pct_24h": 2.393315428230358
+      "quote_volume_24h": 139096136.2852,
+      "change_pct_24h": 1.168147905953676
     },
     {
       "symbol": "PEPEUSDT",
@@ -716,42 +716,42 @@
       "volume_ratio": 1.14,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 137148526.0808,
-      "change_pct_24h": 2.393315428230358
+      "quote_volume_24h": 139096136.2852,
+      "change_pct_24h": 1.168147905953676
     },
     {
       "symbol": "NVDAUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 151.3,
+      "price": 149.91,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 40.8,
-      "volume_ratio": 3.17,
-      "close_time": 1795986899999,
+      "rsi": 30.9,
+      "volume_ratio": 1.96,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 117832867.33049999,
-      "change_pct_24h": 1.5717754991904975
+      "quote_volume_24h": 128583228.05999999,
+      "change_pct_24h": 1.1611422399243843
     },
     {
       "symbol": "NVDAUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 152.06,
+      "price": 150.51,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 65.8,
-      "volume_ratio": 0.48,
-      "close_time": 1795985999999,
+      "rsi": 50.1,
+      "volume_ratio": 2.53,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 117832867.33049999,
-      "change_pct_24h": 1.5717754991904975
+      "quote_volume_24h": 128583228.05999999,
+      "change_pct_24h": 1.1611422399243843
     },
     {
       "symbol": "NVDAUSDT",
@@ -767,42 +767,42 @@
       "volume_ratio": 0.35,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 117832867.33049999,
-      "change_pct_24h": 1.5717754991904975
+      "quote_volume_24h": 128583228.05999999,
+      "change_pct_24h": 1.1611422399243843
     },
     {
       "symbol": "PIEVERSEUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 3.8819,
+      "price": 3.8464,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 56.9,
-      "volume_ratio": 0.72,
-      "close_time": 1795986899999,
+      "rsi": 49.3,
+      "volume_ratio": 0.98,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 86515871.7375,
-      "change_pct_24h": -0.14067215714358428
+      "quote_volume_24h": 85697445.60000001,
+      "change_pct_24h": -0.7577128966355429
     },
     {
       "symbol": "PIEVERSEUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 3.9092,
+      "price": 3.8499,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 54.4,
-      "volume_ratio": 0.62,
-      "close_time": 1795985999999,
+      "rsi": 50.1,
+      "volume_ratio": 0.45,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 86515871.7375,
-      "change_pct_24h": -0.14067215714358428
+      "quote_volume_24h": 85697445.60000001,
+      "change_pct_24h": -0.7577128966355429
     },
     {
       "symbol": "PIEVERSEUSDT",
@@ -818,42 +818,42 @@
       "volume_ratio": 0.53,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 86515871.7375,
-      "change_pct_24h": -0.14067215714358428
+      "quote_volume_24h": 85697445.60000001,
+      "change_pct_24h": -0.7577128966355429
     },
     {
       "symbol": "TRUMPUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.7105,
+      "price": 0.702,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 35.1,
-      "volume_ratio": 1.89,
-      "close_time": 1795986899999,
+      "rsi": 29.5,
+      "volume_ratio": 0.79,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 85207960.63854,
-      "change_pct_24h": -6.1401172083111355
+      "quote_volume_24h": 83710846.04112001,
+      "change_pct_24h": -7.224133368616037
     },
     {
       "symbol": "TRUMPUSDT",
       "interval": "1h",
-      "signal": "WAIT",
-      "score": 0,
-      "price": 0.7168,
-      "entry": null,
-      "sl": null,
-      "tp": null,
-      "rr": null,
-      "rsi": 34.8,
-      "volume_ratio": 1.06,
-      "close_time": 1795985999999,
-      "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 85207960.63854,
-      "change_pct_24h": -6.1401172083111355
+      "signal": "SHORT",
+      "score": 81,
+      "price": 0.7054,
+      "entry": 0.7054,
+      "sl": 0.7301452459111666,
+      "tp": 0.6559095081776669,
+      "rr": 2.0,
+      "rsi": 30.9,
+      "volume_ratio": 1.1,
+      "close_time": 1795989599999,
+      "reason": "EMA20/50 + giao cắt MACD + RSI + khối lượng",
+      "quote_volume_24h": 83710846.04112001,
+      "change_pct_24h": -7.224133368616037
     },
     {
       "symbol": "TRUMPUSDT",
@@ -869,42 +869,42 @@
       "volume_ratio": 0.94,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 85207960.63854,
-      "change_pct_24h": -6.1401172083111355
+      "quote_volume_24h": 83710846.04112001,
+      "change_pct_24h": -7.224133368616037
     },
     {
       "symbol": "SKHYNIXUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 877.2,
+      "price": 870.6,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 49.2,
-      "volume_ratio": 2.02,
-      "close_time": 1795986899999,
+      "rsi": 39.5,
+      "volume_ratio": 2.75,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 66439678.1168,
-      "change_pct_24h": 4.651440870501022
+      "quote_volume_24h": 70644330.8776,
+      "change_pct_24h": 3.894862604540017
     },
     {
       "symbol": "SKHYNIXUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 884.0,
+      "price": 872.6,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 80.1,
-      "volume_ratio": 0.74,
-      "close_time": 1795985999999,
+      "rsi": 62.7,
+      "volume_ratio": 1.48,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 66439678.1168,
-      "change_pct_24h": 4.651440870501022
+      "quote_volume_24h": 70644330.8776,
+      "change_pct_24h": 3.894862604540017
     },
     {
       "symbol": "SKHYNIXUSDT",
@@ -920,42 +920,42 @@
       "volume_ratio": 0.6,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 66439678.1168,
-      "change_pct_24h": 4.651440870501022
+      "quote_volume_24h": 70644330.8776,
+      "change_pct_24h": 3.894862604540017
     },
     {
       "symbol": "XAUUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 3671.0,
+      "price": 3663.0,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 44.6,
-      "volume_ratio": 1.12,
-      "close_time": 1795986899999,
+      "rsi": 30.7,
+      "volume_ratio": 1.38,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 62458200.7352,
-      "change_pct_24h": 0.37989559703737186
+      "quote_volume_24h": 65932366.46400001,
+      "change_pct_24h": 0.05735824319896832
     },
     {
       "symbol": "XAUUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 3675.2,
+      "price": 3663.3,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 64.1,
-      "volume_ratio": 0.47,
-      "close_time": 1795985999999,
+      "rsi": 45.8,
+      "volume_ratio": 1.32,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 62458200.7352,
-      "change_pct_24h": 0.37989559703737186
+      "quote_volume_24h": 65932366.46400001,
+      "change_pct_24h": 0.05735824319896832
     },
     {
       "symbol": "XAUUSDT",
@@ -971,42 +971,42 @@
       "volume_ratio": 0.39,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 62458200.7352,
-      "change_pct_24h": 0.37989559703737186
+      "quote_volume_24h": 65932366.46400001,
+      "change_pct_24h": 0.05735824319896832
     },
     {
       "symbol": "NEARUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 2.967,
+      "price": 2.913,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 46.8,
-      "volume_ratio": 1.57,
-      "close_time": 1795986899999,
+      "rsi": 33.7,
+      "volume_ratio": 1.29,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 60674280.433,
-      "change_pct_24h": 0.6137061029662494
+      "quote_volume_24h": 61973282.664,
+      "change_pct_24h": -1.2542372881356068
     },
     {
       "symbol": "NEARUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 2.988,
+      "price": 2.927,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 56.1,
-      "volume_ratio": 0.57,
-      "close_time": 1795985999999,
+      "rsi": 44.4,
+      "volume_ratio": 1.43,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 60674280.433,
-      "change_pct_24h": 0.6137061029662494
+      "quote_volume_24h": 61973282.664,
+      "change_pct_24h": -1.2542372881356068
     },
     {
       "symbol": "NEARUSDT",
@@ -1022,76 +1022,76 @@
       "volume_ratio": 1.15,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 60674280.433,
-      "change_pct_24h": 0.6137061029662494
+      "quote_volume_24h": 61973282.664,
+      "change_pct_24h": -1.2542372881356068
     },
     {
-      "symbol": "OUSDT",
+      "symbol": "MUUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.6952,
+      "price": 658.88,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 41.9,
-      "volume_ratio": 0.46,
-      "close_time": 1795986899999,
+      "rsi": 31.7,
+      "volume_ratio": 1.88,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 54645123.019999996,
-      "change_pct_24h": -20.72051399724645
+      "quote_volume_24h": 56317303.7306,
+      "change_pct_24h": 2.2680348355247792
     },
     {
-      "symbol": "OUSDT",
+      "symbol": "MUUSDT",
       "interval": "1h",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.6905,
+      "price": 661.76,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 37.6,
-      "volume_ratio": 0.15,
-      "close_time": 1795985999999,
+      "rsi": 56.2,
+      "volume_ratio": 2.01,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 54645123.019999996,
-      "change_pct_24h": -20.72051399724645
+      "quote_volume_24h": 56317303.7306,
+      "change_pct_24h": 2.2680348355247792
     },
     {
-      "symbol": "OUSDT",
+      "symbol": "MUUSDT",
       "interval": "4h",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.6859,
+      "price": 672.89,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 46.9,
-      "volume_ratio": 0.41,
+      "rsi": 68.0,
+      "volume_ratio": 0.72,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 54645123.019999996,
-      "change_pct_24h": -20.72051399724645
+      "quote_volume_24h": 56317303.7306,
+      "change_pct_24h": 2.2680348355247792
     },
     {
       "symbol": "MMTUSDT",
       "interval": "15m",
       "signal": "WAIT",
       "score": 0,
-      "price": 0.1378,
+      "price": 0.139,
       "entry": null,
       "sl": null,
       "tp": null,
       "rr": null,
-      "rsi": 47.2,
-      "volume_ratio": 0.43,
-      "close_time": 1795986899999,
+      "rsi": 52.1,
+      "volume_ratio": 1.42,
+      "close_time": 1795990499999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 53548615.708,
-      "change_pct_24h": 9.257781324820424
+      "quote_volume_24h": 54689764.964,
+      "change_pct_24h": 13.145161290322594
     },
     {
       "symbol": "MMTUSDT",
@@ -1104,11 +1104,11 @@
       "tp": null,
       "rr": null,
       "rsi": 52.1,
-      "volume_ratio": 0.35,
-      "close_time": 1795985999999,
+      "volume_ratio": 0.23,
+      "close_time": 1795989599999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 53548615.708,
-      "change_pct_24h": 9.257781324820424
+      "quote_volume_24h": 54689764.964,
+      "change_pct_24h": 13.145161290322594
     },
     {
       "symbol": "MMTUSDT",
@@ -1124,8 +1124,8 @@
       "volume_ratio": 0.44,
       "close_time": 1795982399999,
       "reason": "Chưa đồng thuận xu hướng, động lượng, RSI và khối lượng",
-      "quote_volume_24h": 53548615.708,
-      "change_pct_24h": 9.257781324820424
+      "quote_volume_24h": 54689764.964,
+      "change_pct_24h": 13.145161290322594
     }
   ],
   "errors": [],
