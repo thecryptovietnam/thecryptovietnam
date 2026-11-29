@@ -1,11 +1,11 @@
 {
-  "generated_at": 1795908000272,
+  "generated_at": 1795910790726,
   "sample": [
     {
       "symbol": "BTCUSDT",
       "interval": "1h",
-      "from": 1794830400000,
-      "to": 1795906799999,
+      "from": 1794834000000,
+      "to": 1795910399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -29,7 +29,7 @@
           "time": 1795413599999,
           "side": "LONG",
           "entry": 61663.53024,
-          "exit": 63430.35535285,
+          "exit": 63430.35233888,
           "return_pct": 2.765,
           "exit_reason": "TP"
         },
@@ -45,7 +45,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 61312.46004,
-          "exit": 60631.51977863,
+          "exit": 60631.51978016,
           "return_pct": -1.211,
           "exit_reason": "SL"
         }
@@ -55,8 +55,8 @@
     {
       "symbol": "ETHUSDT",
       "interval": "1h",
-      "from": 1794830400000,
-      "to": 1795906799999,
+      "from": 1794834000000,
+      "to": 1795910399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -80,7 +80,7 @@
           "time": 1795319999999,
           "side": "SHORT",
           "entry": 1660.387856,
-          "exit": 1689.37055068,
+          "exit": 1689.37000419,
           "return_pct": -1.846,
           "exit_reason": "SL"
         },
@@ -96,7 +96,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 1721.774286,
-          "exit": 1699.3745672,
+          "exit": 1699.37456728,
           "return_pct": -1.401,
           "exit_reason": "SL"
         }
@@ -106,8 +106,8 @@
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
-      "from": 1794830400000,
-      "to": 1795906799999,
+      "from": 1794834000000,
+      "to": 1795910399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -124,8 +124,8 @@
     {
       "symbol": "SOLUSDT",
       "interval": "1h",
-      "from": 1794830400000,
-      "to": 1795906799999,
+      "from": 1794834000000,
+      "to": 1795910399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -141,7 +141,7 @@
           "time": 1795406399999,
           "side": "LONG",
           "entry": 71.36427,
-          "exit": 73.3429412,
+          "exit": 73.3429325,
           "return_pct": 2.673,
           "exit_reason": "TP"
         },
@@ -149,7 +149,7 @@
           "time": 1795593599999,
           "side": "SHORT",
           "entry": 67.756446,
-          "exit": 69.00332777,
+          "exit": 69.00332767,
           "return_pct": -1.94,
           "exit_reason": "SL"
         },
@@ -167,8 +167,8 @@
     {
       "symbol": "WLFIUSDT",
       "interval": "1h",
-      "from": 1794830400000,
-      "to": 1795906799999,
+      "from": 1794834000000,
+      "to": 1795910399999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
