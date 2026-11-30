@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:05:54Z",
+  "updated_at": "2026-11-30T11:18:27Z",
   "items": [
     {
       "title": "French Senate advances 2027 budget with higher proposed crypto fines",
@@ -7,7 +7,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T09:56:39Z",
       "category": "Pháp lý",
-      "priority": 14.99
+      "priority": 14.89
     },
     {
       "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T09:59:46Z",
       "category": "ETF & tổ chức",
-      "priority": 14.99
+      "priority": 14.89
     },
     {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -23,7 +23,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-29T17:01:02Z",
       "category": "ETF & tổ chức",
-      "priority": 13.58
+      "priority": 13.48
     },
     {
       "title": "Prediction market court moves will take some time: State of Crypto",
@@ -31,7 +31,15 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T22:22:44Z",
       "category": "Pháp lý",
-      "priority": 14.02
+      "priority": 13.92
+    },
+    {
+      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T10:19:57Z",
+      "category": "Bitcoin",
+      "priority": 12.92
     },
     {
       "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
@@ -39,7 +47,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T09:09:56Z",
       "category": "Bitcoin",
-      "priority": 12.92
+      "priority": 12.82
     },
     {
       "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
@@ -47,7 +55,15 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T04:15:23Z",
       "category": "Bitcoin",
-      "priority": 12.51
+      "priority": 12.41
+    },
+    {
+      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+      "source": "Decrypt",
+      "published_at": "2026-11-30T10:29:56Z",
+      "category": "Altcoin & DeFi",
+      "priority": 11.93
     },
     {
       "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
@@ -55,7 +71,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T05:13:26Z",
       "category": "Altcoin & DeFi",
-      "priority": 11.59
+      "priority": 11.49
     },
     {
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -63,7 +79,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T14:00:00Z",
       "category": "Bảo mật",
-      "priority": 11.33
+      "priority": 11.22
     },
     {
       "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
@@ -103,7 +119,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T12:43:57Z",
       "category": "Sàn & giao dịch",
-      "priority": 10.22
+      "priority": 10.12
     },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -111,7 +127,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T19:06:11Z",
       "category": "Bitcoin",
-      "priority": 9.75
+      "priority": 9.65
     },
     {
       "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
@@ -119,23 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T13:02:18Z",
       "category": "Bitcoin",
-      "priority": 9.24
-    },
-    {
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-      "source": "Decrypt",
-      "published_at": "2026-11-27T10:15:51Z",
-      "category": "Ethereum",
-      "priority": 9
-    },
-    {
-      "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-      "url": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T11:14:28Z",
-      "category": "Bitcoin",
-      "priority": 9
+      "priority": 9.14
     },
     {
       "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
