@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:53:26Z",
+  "updated_at": "2026-11-30T20:53:03Z",
   "items": [
     {
       "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
@@ -7,7 +7,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T15:25:16Z",
       "category": "ETF & tổ chức",
-      "priority": 14.63
+      "priority": 14.54
     },
     {
       "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
@@ -15,7 +15,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T13:37:59Z",
       "category": "ETF & tổ chức",
-      "priority": 14.48
+      "priority": 14.4
     },
     {
       "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
@@ -23,7 +23,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T13:21:58Z",
       "category": "ETF & tổ chức",
-      "priority": 14.46
+      "priority": 14.37
     },
     {
       "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
@@ -31,15 +31,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T12:37:47Z",
       "category": "ETF & tổ chức",
-      "priority": 14.39
-    },
-    {
-      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-      "source": "CoinDesk",
-      "published_at": "2026-11-30T09:59:46Z",
-      "category": "ETF & tổ chức",
-      "priority": 14.18
+      "priority": 14.31
     },
     {
       "title": "French Senate advances 2027 budget with higher proposed crypto fines",
@@ -47,7 +39,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T09:56:39Z",
       "category": "Pháp lý",
-      "priority": 14.17
+      "priority": 14.09
+    },
+    {
+      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T09:59:46Z",
+      "category": "ETF & tổ chức",
+      "priority": 14.09
     },
     {
       "title": "Prediction market court moves will take some time: State of Crypto",
@@ -55,7 +55,23 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T22:22:44Z",
       "category": "Pháp lý",
-      "priority": 13.21
+      "priority": 13.12
+    },
+    {
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T20:38:01Z",
+      "category": "Bitcoin",
+      "priority": 12.98
+    },
+    {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+      "source": "Decrypt",
+      "published_at": "2026-11-30T20:26:02Z",
+      "category": "Bitcoin",
+      "priority": 12.96
     },
     {
       "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
@@ -63,7 +79,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T18:48:50Z",
       "category": "Bitcoin",
-      "priority": 12.91
+      "priority": 12.83
     },
     {
       "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
@@ -71,7 +87,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T17:46:02Z",
       "category": "Ethereum",
-      "priority": 12.82
+      "priority": 12.74
     },
     {
       "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
@@ -79,7 +95,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T17:12:32Z",
       "category": "Bitcoin",
-      "priority": 12.78
+      "priority": 12.69
     },
     {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -87,7 +103,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-29T17:01:02Z",
       "category": "ETF & tổ chức",
-      "priority": 12.76
+      "priority": 12.68
     },
     {
       "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
@@ -95,7 +111,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T17:02:15Z",
       "category": "Bitcoin",
-      "priority": 12.76
+      "priority": 12.68
     },
     {
       "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
@@ -103,7 +119,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T16:36:27Z",
       "category": "Bitcoin",
-      "priority": 12.73
+      "priority": 12.64
     },
     {
       "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
@@ -111,7 +127,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T13:11:34Z",
       "category": "Bitcoin",
-      "priority": 12.44
+      "priority": 12.36
     },
     {
       "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
@@ -119,31 +135,15 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T12:42:26Z",
       "category": "Bitcoin",
-      "priority": 12.4
+      "priority": 12.32
     },
     {
-      "title": "Live updates: Bitcoin slips to $59,000, eyeing almost a 25% loss for November",
+      "title": "Live updates: Bitcoin slips to $58,000, eyeing a 25% loss for November",
       "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
       "source": "CoinDesk",
       "published_at": "2026-11-30T12:10:44Z",
       "category": "Bitcoin",
-      "priority": 12.36
-    },
-    {
-      "title": "Bitcoin on course to close worst month since June 2022",
-      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-      "source": "CoinDesk",
-      "published_at": "2026-11-30T11:30:00Z",
-      "category": "Bitcoin",
-      "priority": 12.3
-    },
-    {
-      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-      "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-30T10:19:57Z",
-      "category": "Bitcoin",
-      "priority": 12.2
+      "priority": 12.27
     }
   ]
 }
