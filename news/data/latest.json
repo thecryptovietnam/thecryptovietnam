@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:00:34Z",
+  "updated_at": "2026-11-30T03:04:36Z",
   "items": [
     {
       "title": "Prediction market court moves will take some time: State of Crypto",
@@ -7,7 +7,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T22:22:44Z",
       "category": "Pháp lý",
-      "priority": 14.7
+      "priority": 14.61
     },
     {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -15,7 +15,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-29T17:01:02Z",
       "category": "ETF & tổ chức",
-      "priority": 14.25
+      "priority": 14.16
     },
     {
       "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
@@ -23,7 +23,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-28T07:43:00Z",
       "category": "Pháp lý",
-      "priority": 11.48
+      "priority": 11.39
     },
     {
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -31,7 +31,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T14:00:00Z",
       "category": "Bảo mật",
-      "priority": 12.0
+      "priority": 11.91
     },
     {
       "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
@@ -87,7 +87,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T12:43:57Z",
       "category": "Sàn & giao dịch",
-      "priority": 10.89
+      "priority": 10.8
     },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -95,7 +95,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T19:06:11Z",
       "category": "Bitcoin",
-      "priority": 10.42
+      "priority": 10.34
     },
     {
       "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
@@ -103,7 +103,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-28T13:02:18Z",
       "category": "Bitcoin",
-      "priority": 9.92
+      "priority": 9.83
     },
     {
       "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
