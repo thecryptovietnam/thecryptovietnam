@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-01T11:56:33Z",
+  "updated_at": "2026-12-01T14:08:52Z",
   "items": [
     {
-      "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+      "title": "Judge backs six-week deadline to return crypto from Binance hack",
+      "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T13:05:43Z",
+      "category": "Bảo mật",
+      "priority": 14.91
+    },
+    {
+      "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
       "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
       "source": "CoinDesk",
       "published_at": "2026-12-01T11:43:15Z",
       "category": "ETF & tổ chức",
-      "priority": 14.98
+      "priority": 14.8
     },
     {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T09:49:59Z",
-      "category": "Bảo mật",
-      "priority": 14.82
-    },
-    {
-      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
       "source": "Decrypt",
-      "published_at": "2026-11-30T13:37:59Z",
-      "category": "ETF & tổ chức",
-      "priority": 13.14
+      "published_at": "2026-12-01T14:01:03Z",
+      "category": "Bitcoin",
+      "priority": 12.99
     },
     {
       "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
@@ -31,7 +31,15 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T09:56:03Z",
       "category": "Pháp lý",
-      "priority": 14.83
+      "priority": 14.65
+    },
+    {
+      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T09:49:59Z",
+      "category": "Bảo mật",
+      "priority": 14.64
     },
     {
       "title": "Mercado Bitcoin restores more trading services after $49M hack",
@@ -39,7 +47,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T22:37:43Z",
       "category": "Bảo mật",
-      "priority": 13.89
+      "priority": 13.71
     },
     {
       "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
@@ -47,7 +55,31 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T15:25:16Z",
       "category": "ETF & tổ chức",
-      "priority": 13.29
+      "priority": 13.11
+    },
+    {
+      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+      "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T14:05:47Z",
+      "category": "Bitcoin",
+      "priority": 13.0
+    },
+    {
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+      "source": "Decrypt",
+      "published_at": "2026-11-30T13:37:59Z",
+      "category": "ETF & tổ chức",
+      "priority": 12.96
+    },
+    {
+      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+      "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T13:30:00Z",
+      "category": "Bitcoin",
+      "priority": 12.95
     },
     {
       "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
@@ -55,7 +87,31 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T13:21:58Z",
       "category": "ETF & tổ chức",
-      "priority": 13.12
+      "priority": 12.93
+    },
+    {
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T12:55:42Z",
+      "category": "Bitcoin",
+      "priority": 12.9
+    },
+    {
+      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T12:47:02Z",
+      "category": "Bitcoin",
+      "priority": 12.89
+    },
+    {
+      "title": "Live updates: Bitcoin bounces after disastrous November",
+      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T12:51:11Z",
+      "category": "Bitcoin",
+      "priority": 12.89
     },
     {
       "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
@@ -63,7 +119,23 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T12:37:47Z",
       "category": "ETF & tổ chức",
-      "priority": 13.06
+      "priority": 12.87
+    },
+    {
+      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+      "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T12:29:12Z",
+      "category": "Bitcoin",
+      "priority": 12.86
+    },
+    {
+      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T12:22:36Z",
+      "category": "Bitcoin",
+      "priority": 12.85
     },
     {
       "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
@@ -71,79 +143,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-01T11:50:50Z",
       "category": "Bitcoin",
-      "priority": 12.99
-    },
-    {
-      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T10:40:06Z",
-      "category": "Bitcoin",
-      "priority": 12.89
-    },
-    {
-      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-      "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
-      "source": "Decrypt",
-      "published_at": "2026-12-01T10:28:51Z",
-      "category": "Bitcoin",
-      "priority": 12.88
-    },
-    {
-      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-      "source": "CoinDesk",
-      "published_at": "2026-11-30T09:59:46Z",
-      "category": "ETF & tổ chức",
-      "priority": 12.84
-    },
-    {
-      "title": "French Senate advances 2027 budget with higher proposed crypto fines",
-      "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-30T09:56:39Z",
-      "category": "Pháp lý",
-      "priority": 12.83
-    },
-    {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T08:49:40Z",
-      "category": "Bitcoin",
-      "priority": 12.74
-    },
-    {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T08:25:07Z",
-      "category": "Bitcoin",
-      "priority": 12.71
-    },
-    {
-      "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-      "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T06:35:42Z",
-      "category": "Bitcoin",
-      "priority": 12.55
-    },
-    {
-      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T04:30:35Z",
-      "category": "Bitcoin",
-      "priority": 12.38
-    },
-    {
-      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-      "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T04:24:06Z",
-      "category": "Bitcoin",
-      "priority": 12.37
+      "priority": 12.81
     }
   ]
 }
