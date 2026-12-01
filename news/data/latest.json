@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:11:41Z",
+  "updated_at": "2026-12-01T02:25:08Z",
   "items": [
     {
       "title": "Cosmos Hub validators halt blockchain to patch security flaw",
@@ -7,7 +7,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T23:54:05Z",
       "category": "Bảo mật",
-      "priority": 14.98
+      "priority": 14.79
     },
     {
       "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T15:25:16Z",
       "category": "ETF & tổ chức",
-      "priority": 14.27
+      "priority": 14.08
     },
     {
       "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
@@ -23,7 +23,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T13:37:59Z",
       "category": "ETF & tổ chức",
-      "priority": 14.12
+      "priority": 13.93
     },
     {
       "title": "Mercado Bitcoin restores more trading services after $49M hack",
@@ -31,7 +31,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T22:37:43Z",
       "category": "Bảo mật",
-      "priority": 14.87
+      "priority": 14.68
     },
     {
       "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
@@ -39,7 +39,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T13:21:58Z",
       "category": "ETF & tổ chức",
-      "priority": 14.1
+      "priority": 13.91
     },
     {
       "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
@@ -47,15 +47,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T12:37:47Z",
       "category": "ETF & tổ chức",
-      "priority": 14.04
-    },
-    {
-      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-      "source": "CoinDesk",
-      "published_at": "2026-11-30T09:59:46Z",
-      "category": "ETF & tổ chức",
-      "priority": 13.82
+      "priority": 13.85
     },
     {
       "title": "French Senate advances 2027 budget with higher proposed crypto fines",
@@ -63,7 +55,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T09:56:39Z",
       "category": "Pháp lý",
-      "priority": 13.81
+      "priority": 13.63
+    },
+    {
+      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T09:59:46Z",
+      "category": "ETF & tổ chức",
+      "priority": 13.63
     },
     {
       "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
@@ -71,7 +71,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T23:26:02Z",
       "category": "Bitcoin",
-      "priority": 12.94
+      "priority": 12.75
     },
     {
       "title": "Prediction market court moves will take some time: State of Crypto",
@@ -79,7 +79,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-29T22:22:44Z",
       "category": "Pháp lý",
-      "priority": 12.85
+      "priority": 12.66
     },
     {
       "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
@@ -87,7 +87,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T20:38:01Z",
       "category": "Bitcoin",
-      "priority": 12.7
+      "priority": 12.52
     },
     {
       "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
@@ -95,7 +95,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T20:26:02Z",
       "category": "Bitcoin",
-      "priority": 12.69
+      "priority": 12.5
     },
     {
       "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
@@ -103,7 +103,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T18:48:50Z",
       "category": "Bitcoin",
-      "priority": 12.55
+      "priority": 12.37
     },
     {
       "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
@@ -111,7 +111,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T17:46:02Z",
       "category": "Ethereum",
-      "priority": 12.46
+      "priority": 12.28
     },
     {
       "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
@@ -119,7 +119,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T17:12:32Z",
       "category": "Bitcoin",
-      "priority": 12.42
+      "priority": 12.23
     },
     {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -127,7 +127,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-29T17:01:02Z",
       "category": "ETF & tổ chức",
-      "priority": 12.4
+      "priority": 12.22
     },
     {
       "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
@@ -135,7 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-11-30T17:02:15Z",
       "category": "Bitcoin",
-      "priority": 12.4
+      "priority": 12.22
     },
     {
       "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
@@ -143,7 +143,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T16:36:27Z",
       "category": "Bitcoin",
-      "priority": 12.37
+      "priority": 12.18
     }
   ]
 }
