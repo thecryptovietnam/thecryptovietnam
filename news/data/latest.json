@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-02T09:38:12Z",
+  "updated_at": "2026-12-02T11:59:12Z",
   "items": [
+    {
+      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T11:45:51Z",
+      "category": "ETF & tổ chức",
+      "priority": 14.98
+    },
     {
       "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
       "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-02T08:32:09Z",
       "category": "ETF & tổ chức",
-      "priority": 14.91
-    },
-    {
-      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-      "source": "CoinDesk",
-      "published_at": "2026-12-02T07:03:17Z",
-      "category": "Pháp lý",
-      "priority": 14.78
+      "priority": 14.71
     },
     {
       "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
@@ -23,7 +23,15 @@
       "source": "Decrypt",
       "published_at": "2026-12-01T14:01:03Z",
       "category": "Bitcoin",
-      "priority": 11.37
+      "priority": 11.17
+    },
+    {
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T07:03:17Z",
+      "category": "Pháp lý",
+      "priority": 14.59
     },
     {
       "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
@@ -31,7 +39,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T20:23:20Z",
       "category": "Pháp lý",
-      "priority": 13.9
+      "priority": 13.7
     },
     {
       "title": "Judge backs six-week deadline to return crypto from Binance hack",
@@ -39,7 +47,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T13:05:43Z",
       "category": "Bảo mật",
-      "priority": 13.29
+      "priority": 13.09
     },
     {
       "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
@@ -47,15 +55,15 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T11:43:15Z",
       "category": "ETF & tổ chức",
-      "priority": 13.17
+      "priority": 12.98
     },
     {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-01T09:49:59Z",
-      "category": "Bảo mật",
-      "priority": 13.02
+      "published_at": "2026-12-02T11:05:55Z",
+      "category": "Bitcoin",
+      "priority": 12.93
     },
     {
       "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
@@ -63,7 +71,23 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T09:56:03Z",
       "category": "Pháp lý",
-      "priority": 13.02
+      "priority": 12.83
+    },
+    {
+      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T09:49:59Z",
+      "category": "Bảo mật",
+      "priority": 12.82
+    },
+    {
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T09:51:47Z",
+      "category": "Bitcoin",
+      "priority": 12.82
     },
     {
       "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
@@ -71,7 +95,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T05:16:57Z",
       "category": "Bitcoin",
-      "priority": 12.64
+      "priority": 12.44
     },
     {
       "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
@@ -79,7 +103,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T04:49:30Z",
       "category": "Bitcoin",
-      "priority": 12.6
+      "priority": 12.4
     },
     {
       "title": "Mercado Bitcoin restores more trading services after $49M hack",
@@ -87,7 +111,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T22:37:43Z",
       "category": "Bảo mật",
-      "priority": 12.08
+      "priority": 11.89
     },
     {
       "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
@@ -95,7 +119,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T08:14:35Z",
       "category": "Altcoin & DeFi",
-      "priority": 11.88
+      "priority": 11.69
     },
     {
       "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
@@ -103,7 +127,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T17:09:16Z",
       "category": "Bitcoin",
-      "priority": 11.63
+      "priority": 11.43
     },
     {
       "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
@@ -111,7 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T04:39:13Z",
       "category": "Altcoin & DeFi",
-      "priority": 11.58
+      "priority": 11.39
     },
     {
       "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
@@ -119,31 +143,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T14:05:47Z",
       "category": "Bitcoin",
-      "priority": 11.37
-    },
-    {
-      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
-      "source": "Decrypt",
-      "published_at": "2026-11-30T13:37:59Z",
-      "category": "ETF & tổ chức",
-      "priority": 11.33
-    },
-    {
-      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-      "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T13:30:00Z",
-      "category": "Bitcoin",
-      "priority": 11.32
-    },
-    {
-      "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
-      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:51:11Z",
-      "category": "Bitcoin",
-      "priority": 11.27
+      "priority": 11.18
     }
   ]
 }
