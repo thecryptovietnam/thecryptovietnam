@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:44:12Z",
+  "updated_at": "2026-12-02T04:50:13Z",
   "items": [
     {
       "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
@@ -7,7 +7,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T20:23:20Z",
       "category": "Pháp lý",
-      "priority": 14.47
+      "priority": 14.3
     },
     {
       "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T11:43:15Z",
       "category": "ETF & tổ chức",
-      "priority": 13.75
+      "priority": 13.57
     },
     {
       "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
@@ -23,7 +23,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-01T14:01:03Z",
       "category": "Bitcoin",
-      "priority": 11.94
+      "priority": 11.77
     },
     {
       "title": "Judge backs six-week deadline to return crypto from Binance hack",
@@ -31,15 +31,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T13:05:43Z",
       "category": "Bảo mật",
-      "priority": 13.86
-    },
-    {
-      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-      "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T09:56:03Z",
-      "category": "Pháp lý",
-      "priority": 13.6
+      "priority": 13.69
     },
     {
       "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
@@ -47,7 +39,23 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T09:49:59Z",
       "category": "Bảo mật",
-      "priority": 13.59
+      "priority": 13.42
+    },
+    {
+      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+      "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T09:56:03Z",
+      "category": "Pháp lý",
+      "priority": 13.42
+    },
+    {
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T04:49:30Z",
+      "category": "Bitcoin",
+      "priority": 13.0
     },
     {
       "title": "Mercado Bitcoin restores more trading services after $49M hack",
@@ -55,7 +63,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T22:37:43Z",
       "category": "Bảo mật",
-      "priority": 12.66
+      "priority": 12.48
     },
     {
       "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
@@ -63,7 +71,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T17:09:16Z",
       "category": "Bitcoin",
-      "priority": 12.2
+      "priority": 12.03
+    },
+    {
+      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+      "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T04:39:13Z",
+      "category": "Altcoin & DeFi",
+      "priority": 11.98
     },
     {
       "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
@@ -71,7 +87,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T14:05:47Z",
       "category": "Bitcoin",
-      "priority": 11.95
+      "priority": 11.77
     },
     {
       "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
@@ -79,7 +95,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T13:37:59Z",
       "category": "ETF & tổ chức",
-      "priority": 11.91
+      "priority": 11.73
     },
     {
       "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
@@ -87,7 +103,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T13:30:00Z",
       "category": "Bitcoin",
-      "priority": 11.9
+      "priority": 11.72
     },
     {
       "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
@@ -95,23 +111,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T13:21:58Z",
       "category": "ETF & tổ chức",
-      "priority": 11.89
-    },
-    {
-      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:55:42Z",
-      "category": "Bitcoin",
-      "priority": 11.85
-    },
-    {
-      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T12:47:02Z",
-      "category": "Bitcoin",
-      "priority": 11.84
+      "priority": 11.71
     },
     {
       "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
@@ -119,7 +119,23 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T12:51:11Z",
       "category": "Bitcoin",
-      "priority": 11.84
+      "priority": 11.67
+    },
+    {
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T12:55:42Z",
+      "category": "Bitcoin",
+      "priority": 11.67
+    },
+    {
+      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T12:47:02Z",
+      "category": "Bitcoin",
+      "priority": 11.66
     },
     {
       "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
@@ -127,23 +143,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T12:29:12Z",
       "category": "Bitcoin",
-      "priority": 11.81
-    },
-    {
-      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:22:36Z",
-      "category": "Bitcoin",
-      "priority": 11.8
-    },
-    {
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "source": "Decrypt",
-      "published_at": "2026-12-01T11:50:50Z",
-      "category": "Bitcoin",
-      "priority": 11.76
+      "priority": 11.64
     }
   ]
 }
