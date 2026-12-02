@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:50:13Z",
+  "updated_at": "2026-12-02T07:01:13Z",
   "items": [
     {
       "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
@@ -7,7 +7,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T20:23:20Z",
       "category": "Pháp lý",
-      "priority": 14.3
+      "priority": 14.11
     },
     {
       "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T11:43:15Z",
       "category": "ETF & tổ chức",
-      "priority": 13.57
+      "priority": 13.39
     },
     {
       "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
@@ -23,7 +23,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-01T14:01:03Z",
       "category": "Bitcoin",
-      "priority": 11.77
+      "priority": 11.58
     },
     {
       "title": "Judge backs six-week deadline to return crypto from Binance hack",
@@ -31,15 +31,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T13:05:43Z",
       "category": "Bảo mật",
-      "priority": 13.69
-    },
-    {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T09:49:59Z",
-      "category": "Bảo mật",
-      "priority": 13.42
+      "priority": 13.51
     },
     {
       "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
@@ -47,7 +39,23 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T09:56:03Z",
       "category": "Pháp lý",
-      "priority": 13.42
+      "priority": 13.24
+    },
+    {
+      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T09:49:59Z",
+      "category": "Bảo mật",
+      "priority": 13.23
+    },
+    {
+      "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+      "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T05:16:57Z",
+      "category": "Bitcoin",
+      "priority": 12.86
     },
     {
       "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
@@ -55,7 +63,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T04:49:30Z",
       "category": "Bitcoin",
-      "priority": 13.0
+      "priority": 12.82
     },
     {
       "title": "Mercado Bitcoin restores more trading services after $49M hack",
@@ -63,7 +71,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T22:37:43Z",
       "category": "Bảo mật",
-      "priority": 12.48
+      "priority": 12.3
     },
     {
       "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
@@ -71,7 +79,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T17:09:16Z",
       "category": "Bitcoin",
-      "priority": 12.03
+      "priority": 11.84
     },
     {
       "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
@@ -79,7 +87,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T04:39:13Z",
       "category": "Altcoin & DeFi",
-      "priority": 11.98
+      "priority": 11.8
     },
     {
       "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
@@ -87,7 +95,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T14:05:47Z",
       "category": "Bitcoin",
-      "priority": 11.77
+      "priority": 11.59
     },
     {
       "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
@@ -95,7 +103,7 @@
       "source": "Decrypt",
       "published_at": "2026-11-30T13:37:59Z",
       "category": "ETF & tổ chức",
-      "priority": 11.73
+      "priority": 11.55
     },
     {
       "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
@@ -103,7 +111,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T13:30:00Z",
       "category": "Bitcoin",
-      "priority": 11.72
+      "priority": 11.54
     },
     {
       "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
@@ -111,7 +119,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-30T13:21:58Z",
       "category": "ETF & tổ chức",
-      "priority": 11.71
+      "priority": 11.53
     },
     {
       "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
@@ -119,7 +127,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T12:51:11Z",
       "category": "Bitcoin",
-      "priority": 11.67
+      "priority": 11.49
     },
     {
       "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
@@ -127,7 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-01T12:55:42Z",
       "category": "Bitcoin",
-      "priority": 11.67
+      "priority": 11.49
     },
     {
       "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
@@ -135,15 +143,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-01T12:47:02Z",
       "category": "Bitcoin",
-      "priority": 11.66
-    },
-    {
-      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-      "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:29:12Z",
-      "category": "Bitcoin",
-      "priority": 11.64
+      "priority": 11.48
     }
   ]
 }
