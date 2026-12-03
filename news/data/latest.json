@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-03T13:06:56Z",
+  "updated_at": "2026-12-03T15:38:13Z",
   "items": [
+    {
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T14:32:11Z",
+      "category": "ETF & tổ chức",
+      "priority": 14.91
+    },
     {
       "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
       "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-03T12:02:13Z",
       "category": "Bảo mật",
-      "priority": 14.91
-    },
-    {
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T10:27:34Z",
-      "category": "Pháp lý",
-      "priority": 14.78
+      "priority": 14.7
     },
     {
       "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
@@ -23,7 +23,15 @@
       "source": "Decrypt",
       "published_at": "2026-12-02T21:16:04Z",
       "category": "ETF & tổ chức",
-      "priority": 13.68
+      "priority": 13.47
+    },
+    {
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T10:27:34Z",
+      "category": "Pháp lý",
+      "priority": 14.57
     },
     {
       "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
@@ -31,7 +39,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T08:21:03Z",
       "category": "Bảo mật",
-      "priority": 14.6
+      "priority": 14.39
     },
     {
       "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
@@ -39,7 +47,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T07:28:07Z",
       "category": "Bảo mật",
-      "priority": 14.53
+      "priority": 14.32
     },
     {
       "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
@@ -47,7 +55,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T19:54:42Z",
       "category": "ETF & tổ chức",
-      "priority": 13.57
+      "priority": 13.36
     },
     {
       "title": "South Korean parliament passes bill delaying crypto tax until 2029",
@@ -55,7 +63,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T19:13:27Z",
       "category": "Pháp lý",
-      "priority": 13.51
+      "priority": 13.3
     },
     {
       "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
@@ -63,7 +71,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-02T18:36:03Z",
       "category": "Pháp lý",
-      "priority": 13.46
+      "priority": 13.25
     },
     {
       "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
@@ -71,7 +79,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T18:00:00Z",
       "category": "Pháp lý",
-      "priority": 13.41
+      "priority": 13.2
     },
     {
       "title": "Frozen USD1 from Binance hack returned to exchange",
@@ -79,7 +87,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T17:41:57Z",
       "category": "Bảo mật",
-      "priority": 13.38
+      "priority": 13.17
     },
     {
       "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
@@ -87,7 +95,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-02T17:36:03Z",
       "category": "Pháp lý",
-      "priority": 13.37
+      "priority": 13.16
     },
     {
       "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
@@ -95,7 +103,15 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T16:54:36Z",
       "category": "Bảo mật",
-      "priority": 13.32
+      "priority": 13.11
+    },
+    {
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T15:26:36Z",
+      "category": "Bitcoin",
+      "priority": 12.98
     },
     {
       "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
@@ -103,15 +119,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T15:00:00Z",
       "category": "Bảo mật",
-      "priority": 13.16
+      "priority": 12.95
     },
     {
-      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-      "source": "CoinDesk",
-      "published_at": "2026-12-02T13:45:23Z",
-      "category": "Bảo mật",
-      "priority": 13.05
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+      "source": "Decrypt",
+      "published_at": "2026-12-03T13:19:41Z",
+      "category": "Bitcoin",
+      "priority": 12.81
     },
     {
       "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
@@ -119,7 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T12:38:49Z",
       "category": "Bitcoin",
-      "priority": 12.96
+      "priority": 12.75
     },
     {
       "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
@@ -127,23 +143,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T11:48:26Z",
       "category": "Bitcoin",
-      "priority": 12.89
-    },
-    {
-      "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
-      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T11:23:21Z",
-      "category": "Bitcoin",
-      "priority": 12.86
-    },
-    {
-      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-      "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-      "source": "Decrypt",
-      "published_at": "2026-12-03T11:28:20Z",
-      "category": "Ethereum",
-      "priority": 12.86
+      "priority": 12.68
     }
   ]
 }
