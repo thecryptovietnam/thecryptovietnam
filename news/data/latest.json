@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-12-03T07:58:32Z",
+  "updated_at": "2026-12-03T10:46:14Z",
   "items": [
+    {
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T10:27:34Z",
+      "category": "Pháp lý",
+      "priority": 14.97
+    },
+    {
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-03T08:21:03Z",
+      "category": "Bảo mật",
+      "priority": 14.8
+    },
     {
       "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
       "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
       "source": "Decrypt",
       "published_at": "2026-12-02T21:16:04Z",
       "category": "ETF & tổ chức",
-      "priority": 14.11
+      "priority": 13.87
+    },
+    {
+      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T07:28:07Z",
+      "category": "Bảo mật",
+      "priority": 14.72
     },
     {
       "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
@@ -15,15 +39,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T19:54:42Z",
       "category": "ETF & tổ chức",
-      "priority": 13.99
-    },
-    {
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "source": "CoinDesk",
-      "published_at": "2026-12-02T16:54:36Z",
-      "category": "Bảo mật",
-      "priority": 13.74
+      "priority": 13.76
     },
     {
       "title": "South Korean parliament passes bill delaying crypto tax until 2029",
@@ -31,7 +47,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T19:13:27Z",
       "category": "Pháp lý",
-      "priority": 13.94
+      "priority": 13.7
     },
     {
       "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
@@ -39,7 +55,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-02T18:36:03Z",
       "category": "Pháp lý",
-      "priority": 13.89
+      "priority": 13.65
     },
     {
       "title": "Frozen USD1 from Binance hack returned to exchange",
@@ -47,7 +63,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T17:41:57Z",
       "category": "Bảo mật",
-      "priority": 13.81
+      "priority": 13.58
     },
     {
       "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
@@ -55,7 +71,15 @@
       "source": "Decrypt",
       "published_at": "2026-12-02T17:36:03Z",
       "category": "Pháp lý",
-      "priority": 13.8
+      "priority": 13.57
+    },
+    {
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T16:54:36Z",
+      "category": "Bảo mật",
+      "priority": 13.51
     },
     {
       "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
@@ -63,15 +87,15 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T15:36:49Z",
       "category": "Pháp lý",
-      "priority": 13.64
+      "priority": 13.4
     },
     {
       "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-      "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-02T15:00:00Z",
       "category": "Bảo mật",
-      "priority": 13.59
+      "priority": 13.35
     },
     {
       "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
@@ -79,7 +103,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T13:45:23Z",
       "category": "Bảo mật",
-      "priority": 13.48
+      "priority": 13.25
     },
     {
       "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
@@ -87,7 +111,31 @@
       "source": "CoinDesk",
       "published_at": "2026-12-02T11:45:51Z",
       "category": "ETF & tổ chức",
-      "priority": 13.32
+      "priority": 13.08
+    },
+    {
+      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+      "source": "Decrypt",
+      "published_at": "2026-12-03T10:12:22Z",
+      "category": "Bitcoin",
+      "priority": 12.95
+    },
+    {
+      "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+      "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T10:00:49Z",
+      "category": "Bitcoin",
+      "priority": 12.94
+    },
+    {
+      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T08:56:27Z",
+      "category": "Bitcoin",
+      "priority": 12.85
     },
     {
       "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
@@ -95,55 +143,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T08:32:09Z",
       "category": "ETF & tổ chức",
-      "priority": 13.05
-    },
-    {
-      "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
-      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T07:28:07Z",
-      "category": "Bitcoin",
-      "priority": 12.96
-    },
-    {
-      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-      "source": "CoinDesk",
-      "published_at": "2026-12-02T07:03:17Z",
-      "category": "Pháp lý",
-      "priority": 12.92
-    },
-    {
-      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T06:46:21Z",
-      "category": "Bitcoin",
-      "priority": 12.9
-    },
-    {
-      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T05:45:09Z",
-      "category": "Bitcoin",
       "priority": 12.81
-    },
-    {
-      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-      "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T05:14:43Z",
-      "category": "Bitcoin",
-      "priority": 12.77
-    },
-    {
-      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-      "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-02T22:04:48Z",
-      "category": "Bitcoin",
-      "priority": 12.18
     }
   ]
 }
