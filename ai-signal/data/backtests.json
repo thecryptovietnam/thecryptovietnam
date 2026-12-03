@@ -1,15 +1,54 @@
 {
-  "generated_at": 1796333639464,
+  "generated_at": 1796340053597,
   "sample": [
     {
       "symbol": "BTCUSDT",
-      "error": "OKX market API HTTP 429; keep last valid data"
+      "interval": "1h",
+      "from": 1795262400000,
+      "to": 1796338799999,
+      "assumptions": {
+        "fee_bps_each_side": 5,
+        "slippage_bps_each_side": 2,
+        "funding_included": false
+      },
+      "trades": 3,
+      "win_rate": 33.3,
+      "average_return_pct": -0.1,
+      "total_compounded_pct": -0.33,
+      "max_drawdown_pct": -2.15,
+      "sample": [
+        {
+          "time": 1795571999999,
+          "side": "SHORT",
+          "entry": 59227.1522,
+          "exit": 58062.71022,
+          "return_pct": 1.866,
+          "exit_reason": "TIME"
+        },
+        {
+          "time": 1795748399999,
+          "side": "LONG",
+          "entry": 61312.46004,
+          "exit": 60631.50941836,
+          "return_pct": -1.211,
+          "exit_reason": "SL"
+        },
+        {
+          "time": 1795946399999,
+          "side": "SHORT",
+          "entry": 58601.87728,
+          "exit": 59102.5000996,
+          "return_pct": -0.954,
+          "exit_reason": "SL"
+        }
+      ],
+      "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
     },
     {
       "symbol": "ETHUSDT",
       "interval": "1h",
-      "from": 1795255200000,
-      "to": 1796331599999,
+      "from": 1795262400000,
+      "to": 1796338799999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -33,7 +72,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 1721.774286,
-          "exit": 1699.37555273,
+          "exit": 1699.37456161,
           "return_pct": -1.401,
           "exit_reason": "SL"
         },
@@ -41,7 +80,7 @@
           "time": 1796212799999,
           "side": "LONG",
           "entry": 1681.306194,
-          "exit": 1658.16089808,
+          "exit": 1658.16089801,
           "return_pct": -1.477,
           "exit_reason": "SL"
         },
@@ -49,7 +88,7 @@
           "time": 1796248799999,
           "side": "SHORT",
           "entry": 1657.028528,
-          "exit": 1612.29139998,
+          "exit": 1612.29139992,
           "return_pct": 2.6,
           "exit_reason": "TP"
         }
@@ -59,8 +98,8 @@
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
-      "from": 1795255200000,
-      "to": 1796331599999,
+      "from": 1795262400000,
+      "to": 1796338799999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -76,7 +115,7 @@
           "time": 1795942799999,
           "side": "SHORT",
           "entry": 703.449282,
-          "exit": 720.9182138,
+          "exit": 720.91822629,
           "return_pct": -2.583,
           "exit_reason": "SL"
         }
@@ -86,8 +125,8 @@
     {
       "symbol": "SOLUSDT",
       "interval": "1h",
-      "from": 1795255200000,
-      "to": 1796331599999,
+      "from": 1795262400000,
+      "to": 1796338799999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -103,15 +142,15 @@
           "time": 1795593599999,
           "side": "SHORT",
           "entry": 67.756446,
-          "exit": 69.0021987,
-          "return_pct": -1.939,
+          "exit": 69.00305335,
+          "return_pct": -1.94,
           "exit_reason": "SL"
         },
         {
           "time": 1795748399999,
           "side": "LONG",
           "entry": 72.344466,
-          "exit": 71.36309942,
+          "exit": 71.36306413,
           "return_pct": -1.457,
           "exit_reason": "SL"
         },
@@ -119,7 +158,7 @@
           "time": 1795946399999,
           "side": "SHORT",
           "entry": 69.556086,
-          "exit": 70.41022935,
+          "exit": 70.41022995,
           "return_pct": -1.328,
           "exit_reason": "SL"
         },
@@ -137,8 +176,8 @@
     {
       "symbol": "SOXLUSDT",
       "interval": "1h",
-      "from": 1795255200000,
-      "to": 1796331599999,
+      "from": 1795262400000,
+      "to": 1796338799999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -146,15 +185,15 @@
       },
       "trades": 6,
       "win_rate": 66.7,
-      "average_return_pct": 2.462,
-      "total_compounded_pct": 14.85,
+      "average_return_pct": 2.664,
+      "total_compounded_pct": 16.22,
       "max_drawdown_pct": -7.41,
       "sample": [
         {
           "time": 1795744799999,
           "side": "LONG",
           "entry": 34.696938,
-          "exit": 37.71613721,
+          "exit": 37.71610937,
           "return_pct": 8.602,
           "exit_reason": "TP"
         },
@@ -162,7 +201,7 @@
           "time": 1795953599999,
           "side": "LONG",
           "entry": 37.317462,
-          "exit": 38.85246877,
+          "exit": 38.85246839,
           "return_pct": 4.013,
           "exit_reason": "TP"
         },
@@ -170,7 +209,7 @@
           "time": 1796018399999,
           "side": "LONG",
           "entry": 39.55791,
-          "exit": 38.34203842,
+          "exit": 38.34203847,
           "return_pct": -3.174,
           "exit_reason": "SL"
         },
@@ -178,7 +217,7 @@
           "time": 1796093999999,
           "side": "LONG",
           "entry": 42.428484,
-          "exit": 40.61443419,
+          "exit": 40.6144342,
           "return_pct": -4.376,
           "exit_reason": "SL"
         },
@@ -186,7 +225,7 @@
           "time": 1796122799999,
           "side": "LONG",
           "entry": 42.478494,
-          "exit": 46.15392795,
+          "exit": 46.15392793,
           "return_pct": 8.552,
           "exit_reason": "TP"
         },
@@ -194,8 +233,8 @@
           "time": 1796313599999,
           "side": "LONG",
           "entry": 47.039406,
-          "exit": 47.630472,
-          "return_pct": 1.157,
+          "exit": 48.200358,
+          "return_pct": 2.368,
           "exit_reason": "TIME"
         }
       ],
