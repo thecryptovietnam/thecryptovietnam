@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T12:08:33Z",
+  "updated_at": "2026-12-04T13:45:18Z",
   "items": [
     {
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-04T07:52:32Z",
+      "published_at": "2026-12-04T13:01:00Z",
       "category": "ETF & tổ chức",
-      "priority": 14.64
+      "priority": 14.94
     },
     {
       "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
@@ -15,15 +15,23 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T14:32:11Z",
       "category": "ETF & tổ chức",
-      "priority": 13.2
+      "priority": 13.07
     },
     {
-      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-      "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
       "source": "Decrypt",
-      "published_at": "2026-12-02T21:16:04Z",
+      "published_at": "2026-12-04T13:17:47Z",
+      "category": "Bitcoin",
+      "priority": 12.96
+    },
+    {
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T07:52:32Z",
       "category": "ETF & tổ chức",
-      "priority": 11.76
+      "priority": 14.51
     },
     {
       "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
@@ -31,7 +39,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T18:49:01Z",
       "category": "Bảo mật",
-      "priority": 13.56
+      "priority": 13.42
+    },
+    {
+      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+      "source": "Decrypt",
+      "published_at": "2026-12-04T12:27:35Z",
+      "category": "Bitcoin",
+      "priority": 12.89
     },
     {
       "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
@@ -39,7 +55,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T12:02:13Z",
       "category": "Bảo mật",
-      "priority": 12.99
+      "priority": 12.86
     },
     {
       "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
@@ -47,7 +63,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:55:07Z",
       "category": "Bitcoin",
-      "priority": 12.98
+      "priority": 12.85
     },
     {
       "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
@@ -55,7 +71,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:20:46Z",
       "category": "Bitcoin",
-      "priority": 12.93
+      "priority": 12.8
     },
     {
       "title": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
@@ -63,7 +79,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:00:12Z",
       "category": "Bitcoin",
-      "priority": 12.91
+      "priority": 12.77
     },
     {
       "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
@@ -71,15 +87,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T10:54:21Z",
       "category": "Bitcoin",
-      "priority": 12.9
-    },
-    {
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T10:27:34Z",
-      "category": "Pháp lý",
-      "priority": 12.86
+      "priority": 12.76
     },
     {
       "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
@@ -87,7 +95,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T08:21:03Z",
       "category": "Bảo mật",
-      "priority": 12.68
+      "priority": 12.55
     },
     {
       "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
@@ -95,7 +103,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T07:17:55Z",
       "category": "Ethereum",
-      "priority": 12.6
+      "priority": 12.46
     },
     {
       "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
@@ -103,7 +111,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T06:48:07Z",
       "category": "Bitcoin",
-      "priority": 12.55
+      "priority": 12.42
     },
     {
       "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
@@ -111,7 +119,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T06:05:43Z",
       "category": "Bitcoin",
-      "priority": 12.5
+      "priority": 12.36
     },
     {
       "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
@@ -119,7 +127,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T04:52:59Z",
       "category": "Bitcoin",
-      "priority": 12.4
+      "priority": 12.26
     },
     {
       "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
@@ -127,7 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T04:16:22Z",
       "category": "Bitcoin",
-      "priority": 12.34
+      "priority": 12.21
     },
     {
       "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
@@ -135,15 +143,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:01:10Z",
       "category": "Sàn & giao dịch",
-      "priority": 11.91
-    },
-    {
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T21:42:27Z",
-      "category": "Bitcoin",
-      "priority": 11.8
+      "priority": 11.77
     }
   ]
 }

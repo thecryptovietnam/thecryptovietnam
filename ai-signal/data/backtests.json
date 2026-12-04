@@ -1,105 +1,19 @@
 {
-  "generated_at": 1796386108635,
+  "generated_at": 1796391914625,
   "sample": [
     {
       "symbol": "BTCUSDT",
-      "interval": "1h",
-      "from": 1795309200000,
-      "to": 1796385599999,
-      "assumptions": {
-        "fee_bps_each_side": 5,
-        "slippage_bps_each_side": 2,
-        "funding_included": false
-      },
-      "trades": 3,
-      "win_rate": 33.3,
-      "average_return_pct": -0.099,
-      "total_compounded_pct": -0.33,
-      "max_drawdown_pct": -2.15,
-      "sample": [
-        {
-          "time": 1795571999999,
-          "side": "SHORT",
-          "entry": 59227.1522,
-          "exit": 58062.71022,
-          "return_pct": 1.866,
-          "exit_reason": "TIME"
-        },
-        {
-          "time": 1795748399999,
-          "side": "LONG",
-          "entry": 61312.46004,
-          "exit": 60631.59030669,
-          "return_pct": -1.21,
-          "exit_reason": "SL"
-        },
-        {
-          "time": 1795946399999,
-          "side": "SHORT",
-          "entry": 58601.87728,
-          "exit": 59102.49872586,
-          "return_pct": -0.954,
-          "exit_reason": "SL"
-        }
-      ],
-      "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
+      "error": "OKX market API HTTP 429; keep last valid data"
     },
     {
       "symbol": "ETHUSDT",
-      "interval": "1h",
-      "from": 1795309200000,
-      "to": 1796385599999,
-      "assumptions": {
-        "fee_bps_each_side": 5,
-        "slippage_bps_each_side": 2,
-        "funding_included": false
-      },
-      "trades": 4,
-      "win_rate": 50.0,
-      "average_return_pct": 0.29,
-      "total_compounded_pct": 1.1,
-      "max_drawdown_pct": -2.86,
-      "sample": [
-        {
-          "time": 1795571999999,
-          "side": "SHORT",
-          "entry": 1657.138506,
-          "exit": 1631.636262,
-          "return_pct": 1.439,
-          "exit_reason": "TIME"
-        },
-        {
-          "time": 1795748399999,
-          "side": "LONG",
-          "entry": 1721.774286,
-          "exit": 1699.37674801,
-          "return_pct": -1.401,
-          "exit_reason": "SL"
-        },
-        {
-          "time": 1796212799999,
-          "side": "LONG",
-          "entry": 1681.306194,
-          "exit": 1658.16089816,
-          "return_pct": -1.477,
-          "exit_reason": "SL"
-        },
-        {
-          "time": 1796248799999,
-          "side": "SHORT",
-          "entry": 1657.028528,
-          "exit": 1612.29140006,
-          "return_pct": 2.6,
-          "exit_reason": "TP"
-        }
-      ],
-      "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
+      "error": "OKX market API HTTP 429; keep last valid data"
     },
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
-      "from": 1795309200000,
-      "to": 1796385599999,
+      "from": 1795312800000,
+      "to": 1796389199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -115,7 +29,7 @@
           "time": 1795942799999,
           "side": "SHORT",
           "entry": 703.449282,
-          "exit": 720.91819994,
+          "exit": 720.91822971,
           "return_pct": -2.583,
           "exit_reason": "SL"
         }
@@ -123,61 +37,10 @@
       "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
     },
     {
-      "symbol": "SOLUSDT",
-      "interval": "1h",
-      "from": 1795309200000,
-      "to": 1796385599999,
-      "assumptions": {
-        "fee_bps_each_side": 5,
-        "slippage_bps_each_side": 2,
-        "funding_included": false
-      },
-      "trades": 4,
-      "win_rate": 25.0,
-      "average_return_pct": -0.514,
-      "total_compounded_pct": -2.11,
-      "max_drawdown_pct": -4.65,
-      "sample": [
-        {
-          "time": 1795593599999,
-          "side": "SHORT",
-          "entry": 67.756446,
-          "exit": 69.00086155,
-          "return_pct": -1.937,
-          "exit_reason": "SL"
-        },
-        {
-          "time": 1795748399999,
-          "side": "LONG",
-          "entry": 72.344466,
-          "exit": 71.36315464,
-          "return_pct": -1.456,
-          "exit_reason": "SL"
-        },
-        {
-          "time": 1795946399999,
-          "side": "SHORT",
-          "entry": 69.556086,
-          "exit": 70.41022841,
-          "return_pct": -1.328,
-          "exit_reason": "SL"
-        },
-        {
-          "time": 1796248799999,
-          "side": "SHORT",
-          "entry": 71.555686,
-          "exit": 69.57719088,
-          "return_pct": 2.665,
-          "exit_reason": "TP"
-        }
-      ],
-      "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
-    },
-    {
       "symbol": "SOXLUSDT",
       "interval": "1h",
-      "from": 1795309200000,
-      "to": 1796385599999,
+      "from": 1795312800000,
+      "to": 1796389199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -193,15 +56,15 @@
           "time": 1795744799999,
           "side": "LONG",
           "entry": 34.696938,
-          "exit": 37.71601225,
-          "return_pct": 8.601,
+          "exit": 37.71621,
+          "return_pct": 8.602,
           "exit_reason": "TP"
         },
         {
           "time": 1795953599999,
           "side": "LONG",
           "entry": 37.317462,
-          "exit": 38.85246707,
+          "exit": 38.85246976,
           "return_pct": 4.013,
           "exit_reason": "TP"
         },
@@ -209,7 +72,7 @@
           "time": 1796018399999,
           "side": "LONG",
           "entry": 39.55791,
-          "exit": 38.34203864,
+          "exit": 38.34203829,
           "return_pct": -3.174,
           "exit_reason": "SL"
         },
@@ -217,7 +80,7 @@
           "time": 1796093999999,
           "side": "LONG",
           "entry": 42.428484,
-          "exit": 40.61443423,
+          "exit": 40.61443416,
           "return_pct": -4.376,
           "exit_reason": "SL"
         },
@@ -225,7 +88,7 @@
           "time": 1796122799999,
           "side": "LONG",
           "entry": 42.478494,
-          "exit": 46.15392789,
+          "exit": 46.15392798,
           "return_pct": 8.552,
           "exit_reason": "TP"
         },
@@ -236,6 +99,57 @@
           "exit": 44.41171172,
           "return_pct": -5.686,
           "exit_reason": "SL"
+        }
+      ],
+      "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
+    },
+    {
+      "symbol": "SOLUSDT",
+      "interval": "1h",
+      "from": 1795312800000,
+      "to": 1796389199999,
+      "assumptions": {
+        "fee_bps_each_side": 5,
+        "slippage_bps_each_side": 2,
+        "funding_included": false
+      },
+      "trades": 4,
+      "win_rate": 25.0,
+      "average_return_pct": -0.515,
+      "total_compounded_pct": -2.11,
+      "max_drawdown_pct": -4.65,
+      "sample": [
+        {
+          "time": 1795593599999,
+          "side": "SHORT",
+          "entry": 67.756446,
+          "exit": 69.00447455,
+          "return_pct": -1.942,
+          "exit_reason": "SL"
+        },
+        {
+          "time": 1795748399999,
+          "side": "LONG",
+          "entry": 72.344466,
+          "exit": 71.36300544,
+          "return_pct": -1.457,
+          "exit_reason": "SL"
+        },
+        {
+          "time": 1795946399999,
+          "side": "SHORT",
+          "entry": 69.556086,
+          "exit": 70.41023094,
+          "return_pct": -1.328,
+          "exit_reason": "SL"
+        },
+        {
+          "time": 1796248799999,
+          "side": "SHORT",
+          "entry": 71.555686,
+          "exit": 69.57719087,
+          "return_pct": 2.665,
+          "exit_reason": "TP"
         }
       ],
       "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
