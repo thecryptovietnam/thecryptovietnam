@@ -1,11 +1,11 @@
 {
-  "generated_at": 1796423488498,
+  "generated_at": 1796427150027,
   "sample": [
     {
       "symbol": "BTCUSDT",
       "interval": "1h",
-      "from": 1795345200000,
-      "to": 1796421599999,
+      "from": 1795348800000,
+      "to": 1796425199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -13,7 +13,7 @@
       },
       "trades": 2,
       "win_rate": 0.0,
-      "average_return_pct": -1.082,
+      "average_return_pct": -1.083,
       "total_compounded_pct": -2.15,
       "max_drawdown_pct": -2.15,
       "sample": [
@@ -21,15 +21,15 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 61312.46004,
-          "exit": 60631.66121006,
-          "return_pct": -1.21,
+          "exit": 60631.29595717,
+          "return_pct": -1.211,
           "exit_reason": "SL"
         },
         {
           "time": 1795946399999,
           "side": "SHORT",
           "entry": 58601.87728,
-          "exit": 59102.49752171,
+          "exit": 59102.50372482,
           "return_pct": -0.954,
           "exit_reason": "SL"
         }
@@ -39,8 +39,8 @@
     {
       "symbol": "ETHUSDT",
       "interval": "1h",
-      "from": 1795345200000,
-      "to": 1796421599999,
+      "from": 1795348800000,
+      "to": 1796425199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -48,15 +48,15 @@
       },
       "trades": 4,
       "win_rate": 50.0,
-      "average_return_pct": 0.51,
-      "total_compounded_pct": 1.98,
+      "average_return_pct": 1.217,
+      "total_compounded_pct": 4.8,
       "max_drawdown_pct": -2.86,
       "sample": [
         {
           "time": 1795748399999,
           "side": "LONG",
           "entry": 1721.774286,
-          "exit": 1699.37959513,
+          "exit": 1699.36608226,
           "return_pct": -1.401,
           "exit_reason": "SL"
         },
@@ -64,7 +64,7 @@
           "time": 1796212799999,
           "side": "LONG",
           "entry": 1681.306194,
-          "exit": 1658.16089837,
+          "exit": 1658.16089741,
           "return_pct": -1.477,
           "exit_reason": "SL"
         },
@@ -72,7 +72,7 @@
           "time": 1796248799999,
           "side": "SHORT",
           "entry": 1657.028528,
-          "exit": 1612.29140025,
+          "exit": 1612.29139935,
           "return_pct": 2.6,
           "exit_reason": "TP"
         },
@@ -80,9 +80,9 @@
           "time": 1796410799999,
           "side": "SHORT",
           "entry": 1540.081922,
-          "exit": 1502.820504,
-          "return_pct": 2.319,
-          "exit_reason": "TIME"
+          "exit": 1459.31979065,
+          "return_pct": 5.144,
+          "exit_reason": "TP"
         }
       ],
       "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
@@ -90,8 +90,8 @@
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
-      "from": 1795345200000,
-      "to": 1796421599999,
+      "from": 1795348800000,
+      "to": 1796425199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -99,15 +99,15 @@
       },
       "trades": 2,
       "win_rate": 0.0,
-      "average_return_pct": -2.248,
-      "total_compounded_pct": -4.45,
-      "max_drawdown_pct": -4.45,
+      "average_return_pct": -4.073,
+      "total_compounded_pct": -8.0,
+      "max_drawdown_pct": -8.0,
       "sample": [
         {
           "time": 1795942799999,
           "side": "SHORT",
           "entry": 703.449282,
-          "exit": 720.9181846,
+          "exit": 720.91829705,
           "return_pct": -2.583,
           "exit_reason": "SL"
         },
@@ -115,9 +115,9 @@
           "time": 1796417999999,
           "side": "LONG",
           "entry": 971.684298,
-          "exit": 954.05915,
-          "return_pct": -1.914,
-          "exit_reason": "TIME"
+          "exit": 918.61107646,
+          "return_pct": -5.562,
+          "exit_reason": "SL"
         }
       ],
       "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
@@ -125,8 +125,8 @@
     {
       "symbol": "SOXLUSDT",
       "interval": "1h",
-      "from": 1795345200000,
-      "to": 1796421599999,
+      "from": 1795348800000,
+      "to": 1796425199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -142,15 +142,15 @@
           "time": 1795744799999,
           "side": "LONG",
           "entry": 34.696938,
-          "exit": 37.71594398,
-          "return_pct": 8.601,
+          "exit": 37.71631568,
+          "return_pct": 8.602,
           "exit_reason": "TP"
         },
         {
           "time": 1795953599999,
           "side": "LONG",
           "entry": 37.317462,
-          "exit": 38.85246614,
+          "exit": 38.85247119,
           "return_pct": 4.013,
           "exit_reason": "TP"
         },
@@ -158,7 +158,7 @@
           "time": 1796018399999,
           "side": "LONG",
           "entry": 39.55791,
-          "exit": 38.34203876,
+          "exit": 38.3420381,
           "return_pct": -3.174,
           "exit_reason": "SL"
         },
@@ -166,7 +166,7 @@
           "time": 1796093999999,
           "side": "LONG",
           "entry": 42.428484,
-          "exit": 40.61443426,
+          "exit": 40.61443412,
           "return_pct": -4.376,
           "exit_reason": "SL"
         },
@@ -174,7 +174,7 @@
           "time": 1796122799999,
           "side": "LONG",
           "entry": 42.478494,
-          "exit": 46.15392786,
+          "exit": 46.15392802,
           "return_pct": 8.552,
           "exit_reason": "TP"
         },
@@ -190,52 +190,44 @@
       "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
     },
     {
-      "symbol": "SNDKUSDT",
+      "symbol": "SOLUSDT",
       "interval": "1h",
-      "from": 1795345200000,
-      "to": 1796421599999,
+      "from": 1795348800000,
+      "to": 1796425199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
         "funding_included": false
       },
-      "trades": 4,
-      "win_rate": 50.0,
-      "average_return_pct": 1.248,
-      "total_compounded_pct": 4.84,
-      "max_drawdown_pct": -2.29,
+      "trades": 3,
+      "win_rate": 33.3,
+      "average_return_pct": -0.04,
+      "total_compounded_pct": -0.17,
+      "max_drawdown_pct": -2.77,
       "sample": [
         {
-          "time": 1795957199999,
+          "time": 1795748399999,
           "side": "LONG",
-          "entry": 87.577512,
-          "exit": 89.97961628,
-          "return_pct": 2.643,
-          "exit_reason": "TP"
-        },
-        {
-          "time": 1796018399999,
-          "side": "LONG",
-          "entry": 90.928182,
-          "exit": 88.94077607,
-          "return_pct": -2.286,
+          "entry": 72.344466,
+          "exit": 71.36276208,
+          "return_pct": -1.457,
           "exit_reason": "SL"
         },
         {
-          "time": 1796306399999,
-          "side": "LONG",
-          "entry": 92.438484,
-          "exit": 98.32813172,
-          "return_pct": 6.271,
-          "exit_reason": "TP"
+          "time": 1795946399999,
+          "side": "SHORT",
+          "entry": 69.556086,
+          "exit": 70.41023508,
+          "return_pct": -1.328,
+          "exit_reason": "SL"
         },
         {
-          "time": 1796403599999,
-          "side": "LONG",
-          "entry": 103.630722,
-          "exit": 102.039588,
-          "return_pct": -1.635,
-          "exit_reason": "TIME"
+          "time": 1796248799999,
+          "side": "SHORT",
+          "entry": 71.555686,
+          "exit": 69.57719086,
+          "return_pct": 2.665,
+          "exit_reason": "TP"
         }
       ],
       "note": "Kiểm định lịch sử gần đây, không phải kết quả giao dịch thật; chưa tính funding/liquidation, không có ý nghĩa dự báo chắc chắn."
