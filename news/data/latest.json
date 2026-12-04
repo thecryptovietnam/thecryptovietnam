@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T07:28:38Z",
+  "updated_at": "2026-12-04T08:52:01Z",
   "items": [
     {
-      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-03T18:49:01Z",
-      "category": "Bảo mật",
-      "priority": 13.94
+      "published_at": "2026-12-04T07:52:32Z",
+      "category": "ETF & tổ chức",
+      "priority": 14.92
     },
     {
       "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T14:32:11Z",
       "category": "ETF & tổ chức",
-      "priority": 13.59
+      "priority": 13.47
     },
     {
       "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
@@ -23,7 +23,15 @@
       "source": "Decrypt",
       "published_at": "2026-12-02T21:16:04Z",
       "category": "ETF & tổ chức",
-      "priority": 12.15
+      "priority": 12.03
+    },
+    {
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-03T18:49:01Z",
+      "category": "Bảo mật",
+      "priority": 13.83
     },
     {
       "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
@@ -31,7 +39,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T12:02:13Z",
       "category": "Bảo mật",
-      "priority": 13.38
+      "priority": 13.26
     },
     {
       "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
@@ -39,7 +47,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T10:27:34Z",
       "category": "Pháp lý",
-      "priority": 13.25
+      "priority": 13.13
     },
     {
       "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
@@ -47,7 +55,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T08:21:03Z",
       "category": "Bảo mật",
-      "priority": 13.07
+      "priority": 12.96
     },
     {
       "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
@@ -55,7 +63,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T07:28:07Z",
       "category": "Bảo mật",
-      "priority": 13.0
+      "priority": 12.88
     },
     {
       "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
@@ -63,7 +71,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T07:17:55Z",
       "category": "Ethereum",
-      "priority": 12.99
+      "priority": 12.87
     },
     {
       "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
@@ -71,7 +79,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T06:48:07Z",
       "category": "Bitcoin",
-      "priority": 12.94
+      "priority": 12.83
     },
     {
       "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
@@ -79,7 +87,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T06:05:43Z",
       "category": "Bitcoin",
-      "priority": 12.88
+      "priority": 12.77
     },
     {
       "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
@@ -87,7 +95,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T04:52:59Z",
       "category": "Bitcoin",
-      "priority": 12.78
+      "priority": 12.67
     },
     {
       "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
@@ -95,7 +103,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T04:16:22Z",
       "category": "Bitcoin",
-      "priority": 12.73
+      "priority": 12.62
     },
     {
       "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
@@ -103,7 +111,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T21:42:27Z",
       "category": "Bitcoin",
-      "priority": 12.19
+      "priority": 12.07
     },
     {
       "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
@@ -111,7 +119,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-03T20:36:28Z",
       "category": "Bitcoin",
-      "priority": 12.09
+      "priority": 11.98
     },
     {
       "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
@@ -119,7 +127,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T19:54:42Z",
       "category": "ETF & tổ chức",
-      "priority": 12.04
+      "priority": 11.92
     },
     {
       "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
@@ -127,7 +135,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-03T19:38:02Z",
       "category": "Bitcoin",
-      "priority": 12.01
+      "priority": 11.9
     },
     {
       "title": "South Korean parliament passes bill delaying crypto tax until 2029",
@@ -135,15 +143,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-02T19:13:27Z",
       "category": "Pháp lý",
-      "priority": 11.98
-    },
-    {
-      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
-      "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-      "source": "Decrypt",
-      "published_at": "2026-12-02T18:36:03Z",
-      "category": "Pháp lý",
-      "priority": 11.93
+      "priority": 11.86
     }
   ]
 }

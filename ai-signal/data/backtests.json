@@ -1,11 +1,11 @@
 {
-  "generated_at": 1796369313739,
+  "generated_at": 1796374317113,
   "sample": [
     {
       "symbol": "BTCUSDT",
       "interval": "1h",
-      "from": 1795291200000,
-      "to": 1796367599999,
+      "from": 1795294800000,
+      "to": 1796371199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -29,7 +29,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 61312.46004,
-          "exit": 60631.59501336,
+          "exit": 60631.58977102,
           "return_pct": -1.21,
           "exit_reason": "SL"
         },
@@ -37,7 +37,7 @@
           "time": 1795946399999,
           "side": "SHORT",
           "entry": 58601.87728,
-          "exit": 59102.49864593,
+          "exit": 59102.49873496,
           "return_pct": -0.954,
           "exit_reason": "SL"
         }
@@ -47,8 +47,8 @@
     {
       "symbol": "ETHUSDT",
       "interval": "1h",
-      "from": 1795291200000,
-      "to": 1796367599999,
+      "from": 1795294800000,
+      "to": 1796371199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -72,7 +72,7 @@
           "time": 1795748399999,
           "side": "LONG",
           "entry": 1721.774286,
-          "exit": 1699.37709088,
+          "exit": 1699.37692318,
           "return_pct": -1.401,
           "exit_reason": "SL"
         },
@@ -80,7 +80,7 @@
           "time": 1796212799999,
           "side": "LONG",
           "entry": 1681.306194,
-          "exit": 1658.16089819,
+          "exit": 1658.16089818,
           "return_pct": -1.477,
           "exit_reason": "SL"
         },
@@ -88,7 +88,7 @@
           "time": 1796248799999,
           "side": "SHORT",
           "entry": 1657.028528,
-          "exit": 1612.29140009,
+          "exit": 1612.29140007,
           "return_pct": 2.6,
           "exit_reason": "TP"
         }
@@ -98,8 +98,8 @@
     {
       "symbol": "ZECUSDT",
       "interval": "1h",
-      "from": 1795291200000,
-      "to": 1796367599999,
+      "from": 1795294800000,
+      "to": 1796371199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -115,7 +115,7 @@
           "time": 1795942799999,
           "side": "SHORT",
           "entry": 703.449282,
-          "exit": 720.91819334,
+          "exit": 720.91820322,
           "return_pct": -2.583,
           "exit_reason": "SL"
         }
@@ -125,8 +125,8 @@
     {
       "symbol": "SOLUSDT",
       "interval": "1h",
-      "from": 1795291200000,
-      "to": 1796367599999,
+      "from": 1795294800000,
+      "to": 1796371199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -176,8 +176,8 @@
     {
       "symbol": "SOXLUSDT",
       "interval": "1h",
-      "from": 1795291200000,
-      "to": 1796367599999,
+      "from": 1795294800000,
+      "to": 1796371199999,
       "assumptions": {
         "fee_bps_each_side": 5,
         "slippage_bps_each_side": 2,
@@ -193,15 +193,15 @@
           "time": 1795744799999,
           "side": "LONG",
           "entry": 34.696938,
-          "exit": 37.71619467,
-          "return_pct": 8.602,
+          "exit": 37.71607806,
+          "return_pct": 8.601,
           "exit_reason": "TP"
         },
         {
           "time": 1795953599999,
           "side": "LONG",
           "entry": 37.317462,
-          "exit": 38.85246955,
+          "exit": 38.85246796,
           "return_pct": 4.013,
           "exit_reason": "TP"
         },
@@ -209,7 +209,7 @@
           "time": 1796018399999,
           "side": "LONG",
           "entry": 39.55791,
-          "exit": 38.34203831,
+          "exit": 38.34203852,
           "return_pct": -3.174,
           "exit_reason": "SL"
         },
@@ -217,7 +217,7 @@
           "time": 1796093999999,
           "side": "LONG",
           "entry": 42.428484,
-          "exit": 40.61443416,
+          "exit": 40.61443421,
           "return_pct": -4.376,
           "exit_reason": "SL"
         },
@@ -225,7 +225,7 @@
           "time": 1796122799999,
           "side": "LONG",
           "entry": 42.478494,
-          "exit": 46.15392797,
+          "exit": 46.15392792,
           "return_pct": 8.552,
           "exit_reason": "TP"
         },
