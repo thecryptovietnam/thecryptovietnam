@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:19:49Z",
+  "updated_at": "2026-12-04T19:36:48Z",
   "items": [
     {
       "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
@@ -7,7 +7,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T18:15:47Z",
       "category": "Bảo mật",
-      "priority": 14.99
+      "priority": 14.89
     },
     {
       "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
@@ -15,7 +15,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T15:10:31Z",
       "category": "Bảo mật",
-      "priority": 14.74
+      "priority": 14.63
     },
     {
       "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
@@ -23,7 +23,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T13:01:00Z",
       "category": "ETF & tổ chức",
-      "priority": 14.56
+      "priority": 14.45
     },
     {
       "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -31,7 +31,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T07:52:32Z",
       "category": "ETF & tổ chức",
-      "priority": 14.13
+      "priority": 14.02
     },
     {
       "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
@@ -39,7 +39,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T18:49:01Z",
       "category": "Bảo mật",
-      "priority": 13.04
+      "priority": 12.93
+    },
+    {
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "source": "Decrypt",
+      "published_at": "2026-12-04T18:44:59Z",
+      "category": "Bitcoin",
+      "priority": 12.93
     },
     {
       "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
@@ -47,15 +55,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T17:36:03Z",
       "category": "Bitcoin",
-      "priority": 12.94
-    },
-    {
-      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-      "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-      "source": "Decrypt",
-      "published_at": "2026-12-04T16:57:10Z",
-      "category": "Bitcoin",
-      "priority": 12.89
+      "priority": 12.83
     },
     {
       "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
@@ -63,7 +63,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T17:02:57Z",
       "category": "Bitcoin",
-      "priority": 12.89
+      "priority": 12.79
+    },
+    {
+      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+      "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+      "source": "Decrypt",
+      "published_at": "2026-12-04T16:57:10Z",
+      "category": "Bitcoin",
+      "priority": 12.78
     },
     {
       "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
@@ -71,7 +79,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T16:40:07Z",
       "category": "Bitcoin",
-      "priority": 12.86
+      "priority": 12.75
     },
     {
       "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
@@ -79,7 +87,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T16:00:00Z",
       "category": "Bitcoin",
-      "priority": 12.81
+      "priority": 12.7
     },
     {
       "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
@@ -87,7 +95,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T15:45:42Z",
       "category": "Bitcoin",
-      "priority": 12.79
+      "priority": 12.68
     },
     {
       "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
@@ -95,7 +103,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T14:32:11Z",
       "category": "ETF & tổ chức",
-      "priority": 12.68
+      "priority": 12.58
     },
     {
       "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -103,7 +111,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T13:17:47Z",
       "category": "Bitcoin",
-      "priority": 12.58
+      "priority": 12.47
     },
     {
       "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
@@ -111,7 +119,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T12:27:35Z",
       "category": "Bitcoin",
-      "priority": 12.51
+      "priority": 12.4
     },
     {
       "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
@@ -119,7 +127,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T12:02:13Z",
       "category": "Bảo mật",
-      "priority": 12.48
+      "priority": 12.37
     },
     {
       "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
@@ -127,7 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:55:07Z",
       "category": "Bitcoin",
-      "priority": 12.47
+      "priority": 12.36
     },
     {
       "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
@@ -135,15 +143,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:20:46Z",
       "category": "Bitcoin",
-      "priority": 12.42
-    },
-    {
-      "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-      "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T11:00:12Z",
-      "category": "Bitcoin",
-      "priority": 12.39
+      "priority": 12.31
     }
   ]
 }
