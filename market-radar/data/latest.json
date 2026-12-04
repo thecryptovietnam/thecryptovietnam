@@ -1,189 +1,189 @@
 {
-  "status": "live",
-  "generated_at": 1796378298177,
+  "status": "partial",
+  "generated_at": 1796382153270,
   "source": "OKX V5 public SWAP market data — USDT settled (volume ranking is estimated)",
   "ranking_method": "OKX live USDT-settled SWAP; ranked by estimated 24h USDT volume = base volume * latest price",
   "metric": "24h price change, estimated 24h USDT notional, closed 15m USDT volume / previous 20",
   "coins": [
     {
       "symbol": "BTCUSDT",
-      "quote_volume_24h": 25794937015.41972,
-      "change_pct_24h": -4.598895720823714,
-      "volume_ratio_15m": 0.39,
-      "volume_alert": false,
-      "anomaly_score": 14,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "quote_volume_24h": 11657531543.897099,
-      "change_pct_24h": 0.9189891772205527,
-      "volume_ratio_15m": 0.28,
-      "volume_alert": false,
-      "anomaly_score": 3,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "quote_volume_24h": 3768441284.4244,
-      "change_pct_24h": 26.213483929442937,
-      "volume_ratio_15m": 1.53,
-      "volume_alert": false,
-      "anomaly_score": 65,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "quote_volume_24h": 1625134412.9757,
-      "change_pct_24h": 2.0411295273173646,
-      "volume_ratio_15m": 0.39,
-      "volume_alert": false,
-      "anomaly_score": 6,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "SOXLUSDT",
-      "quote_volume_24h": 1410069701.295,
-      "change_pct_24h": -3.3035929587653667,
-      "volume_ratio_15m": 0.66,
+      "quote_volume_24h": 25583473060.621742,
+      "change_pct_24h": -3.3833635402507167,
+      "volume_ratio_15m": 0.4,
       "volume_alert": false,
       "anomaly_score": 10,
       "signal_15m": "WAIT"
     },
     {
-      "symbol": "SNDKUSDT",
-      "quote_volume_24h": 1360712241.5673602,
-      "change_pct_24h": 5.004971826317539,
-      "volume_ratio_15m": 0.52,
-      "volume_alert": false,
-      "anomaly_score": 15,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "NVDAUSDT",
-      "quote_volume_24h": 669151922.5014001,
-      "change_pct_24h": -2.9649052037111767,
-      "volume_ratio_15m": 0.71,
-      "volume_alert": false,
-      "anomaly_score": 9,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "XAUUSDT",
-      "quote_volume_24h": 589093194.2784001,
-      "change_pct_24h": -1.6400960319387092,
-      "volume_ratio_15m": 0.76,
-      "volume_alert": false,
-      "anomaly_score": 5,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "ANTHROPICUSDT",
-      "quote_volume_24h": 525625663.38896,
-      "change_pct_24h": 1.085738905644118,
-      "volume_ratio_15m": 0.61,
-      "volume_alert": false,
-      "anomaly_score": 3,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "quote_volume_24h": 479306975.3976,
-      "change_pct_24h": 2.7501501902409853,
-      "volume_ratio_15m": 0.6,
+      "symbol": "ETHUSDT",
+      "quote_volume_24h": 11668622117.1312,
+      "change_pct_24h": 2.731208185753653,
+      "volume_ratio_15m": 0.47,
       "volume_alert": false,
       "anomaly_score": 8,
       "signal_15m": "WAIT"
     },
     {
-      "symbol": "XRPUSDT",
-      "quote_volume_24h": 450029241.4896,
-      "change_pct_24h": -7.408671901672936,
-      "volume_ratio_15m": 0.74,
+      "symbol": "ZECUSDT",
+      "quote_volume_24h": 3861809332.775,
+      "change_pct_24h": 27.199305740240476,
+      "volume_ratio_15m": 0.99,
       "volume_alert": false,
-      "anomaly_score": 22,
+      "anomaly_score": 60,
       "signal_15m": "WAIT"
     },
     {
-      "symbol": "STRKUSDT",
-      "quote_volume_24h": 422812800.00564003,
-      "change_pct_24h": 8.760107816711592,
-      "volume_ratio_15m": 1.04,
+      "symbol": "SOLUSDT",
+      "quote_volume_24h": 1598029278.8355,
+      "change_pct_24h": 3.417878131766172,
+      "volume_ratio_15m": 0.59,
       "volume_alert": false,
-      "anomaly_score": 27,
+      "anomaly_score": 10,
       "signal_15m": "WAIT"
     },
     {
-      "symbol": "SKHYNIXUSDT",
-      "quote_volume_24h": 398036729.45,
-      "change_pct_24h": -4.8858630356427675,
-      "volume_ratio_15m": 0.23,
-      "volume_alert": false,
-      "anomaly_score": 15,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "quote_volume_24h": 322291655.2752,
-      "change_pct_24h": 1.180376244928083,
-      "volume_ratio_15m": 0.43,
-      "volume_alert": false,
-      "anomaly_score": 4,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "quote_volume_24h": 285768040.208,
-      "change_pct_24h": 5.7635949202214265,
-      "volume_ratio_15m": 0.82,
-      "volume_alert": false,
-      "anomaly_score": 17,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "SOXSUSDT",
-      "quote_volume_24h": 245495921.184,
-      "change_pct_24h": -0.9222661396574461,
-      "volume_ratio_15m": 0.4,
-      "volume_alert": false,
-      "anomaly_score": 3,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "MUUSDT",
-      "quote_volume_24h": 229852849.076,
-      "change_pct_24h": 0.4015510080172202,
-      "volume_ratio_15m": 1.03,
-      "volume_alert": false,
-      "anomaly_score": 2,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "quote_volume_24h": 207879396.4695,
-      "change_pct_24h": 0.41978634754551436,
-      "volume_ratio_15m": 0.51,
-      "volume_alert": false,
-      "anomaly_score": 1,
-      "signal_15m": "WAIT"
-    },
-    {
-      "symbol": "MSTRUSDT",
-      "quote_volume_24h": 188642743.6032,
-      "change_pct_24h": -4.27918570835063,
+      "symbol": "SOXLUSDT",
+      "quote_volume_24h": 1403739289.2071998,
+      "change_pct_24h": -4.415954415954415,
       "volume_ratio_15m": 0.6,
       "volume_alert": false,
       "anomaly_score": 13,
       "signal_15m": "WAIT"
     },
     {
-      "symbol": "TRUMPUSDT",
-      "quote_volume_24h": 158839998.36914998,
-      "change_pct_24h": 5.760188087774298,
-      "volume_ratio_15m": 0.69,
+      "symbol": "SNDKUSDT",
+      "quote_volume_24h": 1350417465.7164302,
+      "change_pct_24h": 4.376701143168216,
+      "volume_ratio_15m": 0.72,
       "volume_alert": false,
-      "anomaly_score": 17,
+      "anomaly_score": 13,
       "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "quote_volume_24h": 665282032.5798,
+      "change_pct_24h": -3.1155576445309974,
+      "volume_ratio_15m": 0.79,
+      "volume_alert": false,
+      "anomaly_score": 9,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "ANTHROPICUSDT",
+      "quote_volume_24h": 531934370.41248006,
+      "change_pct_24h": 0.8328324890529704,
+      "volume_ratio_15m": 1.19,
+      "volume_alert": false,
+      "anomaly_score": 4,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "XAUUSDT",
+      "quote_volume_24h": 524182104.40320003,
+      "change_pct_24h": -2.2481533026442513,
+      "volume_ratio_15m": 0.33,
+      "volume_alert": false,
+      "anomaly_score": 7,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "quote_volume_24h": 484555278.5748,
+      "change_pct_24h": 4.070319132997047,
+      "volume_ratio_15m": 0.54,
+      "volume_alert": false,
+      "anomaly_score": 12,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "quote_volume_24h": 453445863.65099996,
+      "change_pct_24h": -7.550392893747871,
+      "volume_ratio_15m": 0.8,
+      "volume_alert": false,
+      "anomaly_score": 23,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "quote_volume_24h": 430348464.77084,
+      "change_pct_24h": 7.048173294536064,
+      "volume_ratio_15m": 0.97,
+      "volume_alert": false,
+      "anomaly_score": 21,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "SKHYNIXUSDT",
+      "quote_volume_24h": 394881010.9404,
+      "change_pct_24h": -5.087266957556524,
+      "volume_ratio_15m": 0.52,
+      "volume_alert": false,
+      "anomaly_score": 15,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "quote_volume_24h": 323024499.2688,
+      "change_pct_24h": 1.60250506538957,
+      "volume_ratio_15m": 0.45,
+      "volume_alert": false,
+      "anomaly_score": 5,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "quote_volume_24h": 280800015.93,
+      "change_pct_24h": 3.8940312799233823,
+      "volume_ratio_15m": 0.5,
+      "volume_alert": false,
+      "anomaly_score": 12,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "SOXSUSDT",
+      "quote_volume_24h": 243294514.284,
+      "change_pct_24h": 0.4013377926421313,
+      "volume_ratio_15m": 0.27,
+      "volume_alert": false,
+      "anomaly_score": 1,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "MUUSDT",
+      "quote_volume_24h": 218881098.69779998,
+      "change_pct_24h": -1.472538775952137,
+      "volume_ratio_15m": 0.94,
+      "volume_alert": false,
+      "anomaly_score": 4,
+      "signal_15m": "WAIT"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "quote_volume_24h": 201830046.84,
+      "change_pct_24h": 0.8894616085740381,
+      "volume_ratio_15m": null,
+      "volume_alert": false,
+      "anomaly_score": 3,
+      "signal_15m": null
+    },
+    {
+      "symbol": "MSTRUSDT",
+      "quote_volume_24h": 188986355.92880002,
+      "change_pct_24h": -1.1990407673860837,
+      "volume_ratio_15m": null,
+      "volume_alert": false,
+      "anomaly_score": 4,
+      "signal_15m": null
+    },
+    {
+      "symbol": "KORUUSDT",
+      "quote_volume_24h": 159262453.19656,
+      "change_pct_24h": -11.902766135792131,
+      "volume_ratio_15m": null,
+      "volume_alert": false,
+      "anomaly_score": 36,
+      "signal_15m": null
     }
   ],
   "note": "Rules-based anomaly score; not a probability or advice."
