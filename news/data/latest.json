@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-04T17:14:01Z",
+  "updated_at": "2026-12-04T18:19:49Z",
   "items": [
+    {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "source": "Decrypt",
+      "published_at": "2026-12-04T18:15:47Z",
+      "category": "Bảo mật",
+      "priority": 14.99
+    },
     {
       "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
       "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
       "source": "CoinDesk",
       "published_at": "2026-12-04T15:10:31Z",
       "category": "Bảo mật",
-      "priority": 14.83
+      "priority": 14.74
     },
     {
       "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
@@ -15,15 +23,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T13:01:00Z",
       "category": "ETF & tổ chức",
-      "priority": 14.65
-    },
-    {
-      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-      "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-      "source": "Decrypt",
-      "published_at": "2026-12-04T16:57:10Z",
-      "category": "Bitcoin",
-      "priority": 12.98
+      "priority": 14.56
     },
     {
       "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -31,7 +31,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T07:52:32Z",
       "category": "ETF & tổ chức",
-      "priority": 14.22
+      "priority": 14.13
     },
     {
       "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
@@ -39,7 +39,23 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T18:49:01Z",
       "category": "Bảo mật",
-      "priority": 13.13
+      "priority": 13.04
+    },
+    {
+      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+      "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+      "source": "Decrypt",
+      "published_at": "2026-12-04T17:36:03Z",
+      "category": "Bitcoin",
+      "priority": 12.94
+    },
+    {
+      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+      "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+      "source": "Decrypt",
+      "published_at": "2026-12-04T16:57:10Z",
+      "category": "Bitcoin",
+      "priority": 12.89
     },
     {
       "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
@@ -47,7 +63,15 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T17:02:57Z",
       "category": "Bitcoin",
-      "priority": 12.98
+      "priority": 12.89
+    },
+    {
+      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T16:40:07Z",
+      "category": "Bitcoin",
+      "priority": 12.86
     },
     {
       "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
@@ -55,7 +79,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T16:00:00Z",
       "category": "Bitcoin",
-      "priority": 12.9
+      "priority": 12.81
     },
     {
       "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
@@ -63,7 +87,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T15:45:42Z",
       "category": "Bitcoin",
-      "priority": 12.88
+      "priority": 12.79
     },
     {
       "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
@@ -71,7 +95,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-03T14:32:11Z",
       "category": "ETF & tổ chức",
-      "priority": 12.78
+      "priority": 12.68
     },
     {
       "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -79,7 +103,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T13:17:47Z",
       "category": "Bitcoin",
-      "priority": 12.67
+      "priority": 12.58
     },
     {
       "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
@@ -87,7 +111,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T12:27:35Z",
       "category": "Bitcoin",
-      "priority": 12.6
+      "priority": 12.51
     },
     {
       "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
@@ -95,7 +119,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T12:02:13Z",
       "category": "Bảo mật",
-      "priority": 12.57
+      "priority": 12.48
     },
     {
       "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
@@ -103,7 +127,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:55:07Z",
       "category": "Bitcoin",
-      "priority": 12.56
+      "priority": 12.47
     },
     {
       "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
@@ -111,7 +135,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:20:46Z",
       "category": "Bitcoin",
-      "priority": 12.51
+      "priority": 12.42
     },
     {
       "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
@@ -119,31 +143,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T11:00:12Z",
       "category": "Bitcoin",
-      "priority": 12.48
-    },
-    {
-      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T10:54:21Z",
-      "category": "Bitcoin",
-      "priority": 12.47
-    },
-    {
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T08:21:03Z",
-      "category": "Bảo mật",
-      "priority": 12.26
-    },
-    {
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T07:17:55Z",
-      "category": "Ethereum",
-      "priority": 12.17
+      "priority": 12.39
     }
   ]
 }
