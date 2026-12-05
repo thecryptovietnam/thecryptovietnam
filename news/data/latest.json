@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:37:10Z",
+  "updated_at": "2026-12-05T06:35:31Z",
   "items": [
     {
       "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -7,7 +7,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T23:59:34Z",
       "category": "Pháp lý",
-      "priority": 14.53
+      "priority": 14.45
     },
     {
       "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
@@ -15,7 +15,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T20:06:06Z",
       "category": "ETF & tổ chức",
-      "priority": 14.21
+      "priority": 14.13
     },
     {
       "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
@@ -23,7 +23,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T13:01:00Z",
       "category": "ETF & tổ chức",
-      "priority": 13.62
+      "priority": 13.54
     },
     {
       "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
@@ -31,7 +31,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T18:15:47Z",
       "category": "Bảo mật",
-      "priority": 14.05
+      "priority": 13.97
     },
     {
       "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
@@ -39,7 +39,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T15:10:31Z",
       "category": "Bảo mật",
-      "priority": 13.8
+      "priority": 13.72
     },
     {
       "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -47,7 +47,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T07:52:32Z",
       "category": "ETF & tổ chức",
-      "priority": 13.19
+      "priority": 13.11
     },
     {
       "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
@@ -55,7 +55,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-05T02:11:09Z",
       "category": "Bitcoin",
-      "priority": 12.71
+      "priority": 12.63
     },
     {
       "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
@@ -63,7 +63,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-05T01:33:03Z",
       "category": "Bitcoin",
-      "priority": 12.66
+      "priority": 12.58
     },
     {
       "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
@@ -71,7 +71,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T23:51:40Z",
       "category": "Bitcoin",
-      "priority": 12.52
+      "priority": 12.44
     },
     {
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -79,7 +79,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T22:46:06Z",
       "category": "Bitcoin",
-      "priority": 12.43
+      "priority": 12.35
     },
     {
       "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -87,7 +87,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T22:06:02Z",
       "category": "Bitcoin",
-      "priority": 12.37
+      "priority": 12.29
     },
     {
       "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
@@ -95,7 +95,7 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T20:22:40Z",
       "category": "Bitcoin",
-      "priority": 12.23
+      "priority": 12.15
     },
     {
       "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
@@ -103,7 +103,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T20:15:03Z",
       "category": "Bitcoin",
-      "priority": 12.22
+      "priority": 12.14
     },
     {
       "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
@@ -111,7 +111,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T18:49:01Z",
       "category": "Bảo mật",
-      "priority": 12.1
+      "priority": 12.02
     },
     {
       "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
@@ -119,7 +119,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T18:44:59Z",
       "category": "Bitcoin",
-      "priority": 12.09
+      "priority": 12.01
     },
     {
       "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
@@ -127,7 +127,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T17:36:03Z",
       "category": "Bitcoin",
-      "priority": 12.0
+      "priority": 11.92
     },
     {
       "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
@@ -135,7 +135,7 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-04T17:02:57Z",
       "category": "Bitcoin",
-      "priority": 11.95
+      "priority": 11.87
     },
     {
       "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
@@ -143,7 +143,7 @@
       "source": "Decrypt",
       "published_at": "2026-12-04T16:57:10Z",
       "category": "Bitcoin",
-      "priority": 11.94
+      "priority": 11.86
     }
   ]
 }
